@@ -1,0 +1,1717 @@
+0 to   1833 = Compressed sprite graphics
+  1834 to   303A = Compressed sprite graphics
+  303B to   4836 = Compressed sprite graphics
+  4837 to   600F = Compressed sprite graphics
+  6010 to   7768 = Compressed sprite graphics
+  7769 to   7FFE = Compressed map [20] data
+            7FFF = Unused
+
+
+
+  FFB0 to   FFFF = Internal header
+ 10000 to  116F8 = Compressed sprite graphics
+ 116F9 to  12DF0 = Compressed sprite graphics
+ 12DF1 to  144C4 = Compressed sprite graphics
+ 144C5 to  15B88 = Compressed sprite graphics
+ 15B89 to  1721C = Compressed sprite graphics
+ 1721D to  17F9D = Compressed sprite graphics
+
+
+
+ 20000 to  21692 = Compressed sprite graphics
+ 21693 to  22D1C = Compressed sprite graphics
+ 22D1D to  24390 = Compressed sprite graphics
+ 24391 to  259E1 = Compressed sprite graphics
+ 259E2 to  27018 = Compressed sprite graphics
+ 27019 to  27FF3 = *** UNKNOWN - Compressed data ***
+ 27FF4 to  27FFF = Unused
+ 28000 to  288AB = Sprite placement pointers
+ 288AC to  2E96C = Sprite placement data
+
+ 30000 to  3162F = Compressed sprite graphics
+ 31630 to  32C52 = Compressed sprite graphics
+ 32C53 to  34264 = Compressed sprite graphics
+ 34265 to  35871 = Compressed sprite graphics
+ 35872 to  36E4C = Compressed sprite graphics
+ 36E4D to  37F55 = Compressed sprite graphics
+ 37F56 to  37FFF = Compressed map arrangement data
+ 38000 to  388AB = Sprite placement pointers
+ 388AC to  3EB8B = Sprite placement data
+
+ 40000 to  415D6 = Compressed map graphics
+ 415D7 to  42BAB = Compressed sprite graphics
+ 42BAC to  4416D = Compressed sprite graphics
+ 4416E to  456E5 = Compressed sprite graphics
+ 456E6 to  46C57 = Compressed sprite graphics
+ 46C58 to  47FE3 = Compressed sprite graphics
+
+
+
+ 50000 to  51559 = Compressed sprite graphics
+ 5155A to  52A7F = Compressed sprite graphics
+ 52A80 to  53F8B = Compressed sprite graphics
+ 53F8C to  5540A = Compressed sprite graphics
+ 5540B to  56889 = Compressed sprite graphics
+ 5688A to  57CE7 = Compressed sprite graphics
+ 57CE8 to  57FFE = Compressed sprite graphics
+           57FFF = Unused
+
+
+
+ 60000 to  613FD = Compressed map graphics
+ 613FE to  627F4 = Compressed sprite graphics
+ 627F5 to  63BE5 = Compressed sprite graphics
+ 63BE6 to  64FC8 = Compressed sprite graphics
+ 64FC9 to  662A5 = *** UNKNOWN - Compressed data ***
+ 662A6 to  67377 = *** UNKNOWN - Compressed data ***
+ 67378 to  67FA7 = *** UNKNOWN - Compressed data ***
+
+ 6959C to  6A28B = Map metadata pointers
+ 6A28C to  6A504 = Map metadata internal pointers
+
+ 70000 to  71050 = Compressed sprite graphics
+ 71051 to  71E5A = *** UNKNOWN - Compressed data ***
+ 71E5B to  72BCE = Compressed sprite graphics
+ 72BCF to  738DC = Compressed map arrangement data
+ 738DD to  744E5 = Compressed map arrangement data
+ 744E6 to  750B7 = *** UNKNOWN - Compressed data ***
+ 750B8 to  75C73 = Compressed map [20] data
+ 75C74 to  7682D = Compressed map arrangement data
+ 7682E to  773CA = Compressed map arrangement data
+ 773CB to  77F4E = *** UNKNOWN - Compressed data ***
+ 77F4F to  77FFE = Compressed map arrangement data
+           77FFF = Unused
+
+
+
+ 80000 to  80B71 = Compressed sprite graphics
+ 80B72 to  81695 = Compressed map arrangement data
+ 81696 to  82190 = Compressed map arrangement data
+ 82191 to  82C71 = Music - (restart)
+ 82C72 to  83748 = Compressed sprite graphics
+ 83749 to  84219 = Compressed map arrangement data
+ 8421A to  84CEA = *** UNKNOWN - Compressed data ***
+ 84CEB to  857B4 = *** UNKNOWN - Compressed data ***
+ 857B5 to  86269 = Compressed map graphics
+ 8626A to  86D08 = Compressed map arrangement data
+ 86D09 to  8777D = Compressed sprite graphics
+ 8777E to  87F8B = Compressed map graphics
+
+
+
+ 8E4A0 to  8FFFF = Unused
+ 90000 to  90A24 = *** UNKNOWN - Compressed data ***
+ 90A25 to  91420 = Compressed map [20] data
+ 91421 to  91E14 = *** UNKNOWN - Compressed data ***
+ 91E15 to  927FC = Compressed map [20] data
+ 927FD to  931AA = Compressed map [20] data
+ 931AB to  93B47 = Compressed map arrangement data
+ 93B48 to  944D4 = *** UNKNOWN - Compressed data ***
+ 944D5 to  94E04 = Compressed map [20] data
+ 94E05 to  95733 = Compressed map [20] data
+ 95734 to  9605A = Compressed map [20] data
+ 9605B to  9694F = Compressed sprite graphics
+ 96950 to  97216 = *** UNKNOWN - Compressed data ***
+ 97217 to  97AD1 = Compressed sprite graphics
+ 97AD2 to  97FFD = Compressed sprite graphics
+ 97FFE to  97FFF = Unused
+
+
+
+ 9F220 to  9FFFF = Unused
+ A0000 to  A088F = Compressed map arrangement data
+ A0890 to  A1079 = *** UNKNOWN - Compressed data ***
+ A107A to  A1834 = Compressed map arrangement data
+ A1835 to  A1FE7 = *** UNKNOWN - Compressed data ***
+ A1FE8 to  A2758 = *** UNKNOWN - Compressed data ***
+ A2759 to  A2EBC = Compressed map arrangement data
+ A2EBD to  A3620 = *** UNKNOWN - Compressed data ***
+ A3621 to  A3D3C = Compressed map [20] data
+ A3D3D to  A444C = Compressed sprite graphics
+ A444D to  A4B4F = *** UNKNOWN - Compressed data ***
+ A4B50 to  A522E = *** UNKNOWN - Compressed data ***
+ A522F to  A5905 = *** UNKNOWN - Compressed data ***
+ A5906 to  A5FDA = *** UNKNOWN - Compressed data ***
+ A5FDB to  A666D = *** UNKNOWN - Compressed data ***
+ A666E to  A6CD8 = Compressed map [20] data
+ A6CD9 to  A732E = Compressed map arrangement data
+ A732F to  A794B = *** UNKNOWN - Compressed data ***
+ A794C to  A7F47 = *** UNKNOWN - Compressed data ***
+ A7F48 to  A7FFF = Compressed map arrangement data
+
+
+
+ B0000 to  B05F7 = Compressed map arrangement data
+ B05F8 to  B0BEF = Compressed map arrangement data
+ B0BF0 to  B11E1 = *** UNKNOWN - Compressed data ***
+ B11E2 to  B17D0 = *** UNKNOWN - Compressed data ***
+ B17D1 to  B1DB3 = Compressed map arrangement data
+ B1DB4 to  B237D = *** UNKNOWN - Compressed data ***
+ B237E to  B2941 = Compressed map [20] data
+ B2942 to  B2F04 = Compressed sprite graphics
+ B2F05 to  B347A = *** UNKNOWN - Compressed data ***
+ B347B to  B39D5 = Compressed map arrangement data
+ B39D6 to  B3F2F = Compressed map arrangement data
+ B3F30 to  B4479 = Compressed map arrangement data
+ B447A to  B49A9 = *** UNKNOWN - Compressed data ***
+ B49AA to  B4ED4 = *** UNKNOWN - Compressed data ***
+ B4ED5 to  B53F4 = Compressed map arrangement data
+ B53F5 to  B58FE = *** UNKNOWN - Compressed data ***
+ B58FF to  B5DEE = Compressed map arrangement data
+ B5DEF to  B62DD = Compressed map arrangement data
+ B62DE to  B67CB = *** UNKNOWN - Compressed data ***
+ B67CC to  B6CAC = Compressed sprite graphics
+ B6CAD to  B7182 = Compressed map arrangement data
+ B7183 to  B7653 = Compressed map arrangement data
+ B7654 to  B7B05 = Compressed map arrangement data
+ B7B06 to  B7FAC = Compressed map [20] data
+
+
+
+ C0000 to  C04A0 = Compressed map arrangement data
+ C04A1 to  C093B = *** UNKNOWN - Compressed data ***
+ C093C to  C0DD4 = Compressed map arrangement data
+ C0DD5 to  C1269 = Compressed map arrangement data
+ C126A to  C16EE = Compressed map arrangement data
+ C16EF to  C1B6B = Compressed map arrangement data
+ C1B6C to  C1FE4 = Compressed map arrangement data
+ C1FE5 to  C245A = Compressed map graphics (2BPP)
+ C245B to  C28C9 = Compressed map arrangement data
+ C28CA to  C2D2E = *** UNKNOWN - Compressed data ***
+ C2D2F to  C3191 = *** UNKNOWN - Compressed data ***
+ C3192 to  C35E2 = *** UNKNOWN - Compressed data ***
+ C35E3 to  C39E1 = Compressed map arrangement data
+ C39E2 to  C3DDA = *** UNKNOWN - Compressed data ***
+ C3DDB to  C41CC = Compressed map arrangement data
+ C41CD to  C45BD = Compressed map arrangement data
+ C45BE to  C499D = Compressed map [20] data
+ C499E to  C4D72 = Compressed map arrangement data
+ C4D73 to  C5145 = Compressed map arrangement data
+ C5146 to  C5512 = Compressed map arrangement data
+ C5513 to  C58DA = Compressed map [20] data
+ C58DB to  C5C90 = Compressed map [20] data
+ C5C91 to  C6037 = Compressed sprite graphics
+ C6038 to  C63CF = Compressed map arrangement data
+ C63D0 to  C6738 = Compressed map arrangement data
+ C6739 to  C6A9A = Compressed map [20] data
+ C6A9B to  C6DFB = Compressed map arrangement data
+ C6DFC to  C7159 = Compressed map arrangement data
+ C715A to  C74B6 = *** UNKNOWN - Compressed data ***
+ C74B7 to  C77FB = *** UNKNOWN - Compressed data ***
+ C77FC to  C7B3B = Compressed map arrangement data
+ C7B3C to  C7E70 = Compressed map arrangement data
+ C7E71 to  C7FD9 = Compressed map arrangement data
+
+
+
+ D0000 to  D0332 = Compressed map arrangement data
+ D0333 to  D065B = *** UNKNOWN - Compressed data ***
+ D065C to  D097C = Compressed map arrangement data
+ D097D to  D0C9C = Compressed map arrangement data
+ D0C9D to  D0FAC = Compressed map arrangement data
+ D0FAD to  D12BB = Compressed map arrangement data
+ D12BC to  D15BE = Compressed map arrangement data
+ D15BF to  D18BF = Compressed map arrangement data
+ D18C0 to  D1BB2 = Compressed map arrangement data
+ D1BB3 to  D1EA4 = Compressed map arrangement data
+ D1EA5 to  D218B = *** UNKNOWN - Compressed data ***
+ D218C to  D2470 = *** UNKNOWN - Compressed data ***
+ D2471 to  D2750 = Compressed map arrangement data
+ D2751 to  D2A23 = Compressed map arrangement data
+ D2A24 to  D2CF4 = Compressed map arrangement data
+
+ D3275 to  D352C = Compressed map arrangement data
+ D352D to  D37E2 = Compressed map arrangement data
+ D37E3 to  D3A97 = Compressed map arrangement data
+ D3A98 to  D3D3D = Compressed map arrangement data
+ D3D3E to  D3FE0 = Compressed map arrangement data
+ D3FE1 to  D427A = Compressed map arrangement data
+ D427B to  D4510 = Compressed map arrangement data
+ D4511 to  D479D = *** UNKNOWN - Compressed data ***
+ D479E to  D4A28 = Compressed map arrangement data
+ D4A29 to  D4CB0 = Compressed map arrangement data
+ D4CB1 to  D4F37 = Compressed map arrangement data
+ D4F38 to  D51B0 = Compressed map arrangement data
+ D51B1 to  D5422 = *** UNKNOWN - Compressed data ***
+ D5423 to  D5692 = Compressed map arrangement data
+ D5693 to  D58FD = *** UNKNOWN - Compressed data ***
+ D58FE to  D5B61 = Compressed map arrangement data
+ D5B62 to  D5DC4 = Compressed map arrangement data
+ D5DC5 to  D6024 = Compressed map arrangement data
+ D6025 to  D627C = Compressed map arrangement data
+ D627D to  D64D3 = *** UNKNOWN - Compressed data ***
+ D64D4 to  D6724 = Compressed map arrangement data
+ D6725 to  D696D = Compressed map arrangement data
+ D696E to  D6BA8 = *** UNKNOWN - Compressed data ***
+ D6BA9 to  D6DE1 = Compressed map arrangement data
+ D6DE2 to  D7017 = Compressed map [20] data
+ D7018 to  D724D = *** UNKNOWN - Compressed data ***
+ D724E to  D7481 = Compressed map arrangement data
+ D7482 to  D7693 = Compressed map arrangement data
+ D7694 to  D7897 = Compressed map arrangement data
+ D7898 to  D7A97 = Compressed map arrangement data
+
+ D7C98 to  D7E95 = Compressed map [20] data
+ D7E96 to  D7FF8 = Compressed map arrangement data
+
+
+
+ DB92A to  DBB5A = Level-up stats data
+ DBB5B to  DBBDA = Weapon data
+ DBBDB to  DBC5A = Armor data
+ DBC5B to  DBC9A = Armor status ailment immunities
+ DBC9B to  DBCC2 = Ring data
+ DBCC3 to  DBD88 = Enemy data pointers
+ DBD89 to  DC6FC = Enemy data
+
+
+
+ E0000 to  E01E5 = Compressed map arrangement data
+ E01E6 to  E03C0 = Compressed map arrangement data
+ E03C1 to  E057C = Compressed map arrangement data
+ E057D to  E0734 = *** UNKNOWN - Compressed data ***
+ E0735 to  E08EA = Compressed map arrangement data
+ E08EB to  E0A9E = Compressed map arrangement data
+ E0A9F to  E0C48 = *** UNKNOWN - Compressed data ***
+ E0C49 to  E0DEF = Compressed map arrangement data
+ E0DF0 to  E0F8F = Compressed map arrangement data
+ E0F90 to  E10DC = *** UNKNOWN - Compressed data ***
+ E10DD to  E1227 = Compressed map arrangement data
+ E1228 to  E1370 = Compressed map arrangement data
+ E1371 to  E14B7 = Compressed map arrangement data
+ E14B8 to  E15FC = Compressed map arrangement data
+ E15FD to  E173C = Compressed map arrangement data
+ E173D to  E1877 = *** UNKNOWN - Compressed data ***
+ E1878 to  E19B2 = *** UNKNOWN - Compressed data ***
+ E19B3 to  E1AE7 = *** UNKNOWN - Compressed data ***
+ E1AE8 to  E1C16 = Compressed map arrangement data
+ E1C17 to  E1D45 = *** UNKNOWN - Compressed data ***
+ E1D46 to  E1E72 = *** UNKNOWN - Compressed data ***
+ E1E73 to  E1F94 = Compressed map arrangement data
+ E1F95 to  E20B5 = Compressed map [20] data
+ E20B6 to  E21CE = Compressed map arrangement data
+ E21CF to  E22DB = Compressed map [20] data
+ E22DC to  E23E7 = *** UNKNOWN - Compressed data ***
+ E23E8 to  E24F2 = Compressed map arrangement data
+ E24F3 to  E25FD = Compressed map arrangement data
+ E25FE to  E2707 = Compressed map [20] data
+ E2708 to  E2809 = Compressed map arrangement data
+ E280A to  E290A = Compressed map arrangement data
+ E290B to  E2A0B = Compressed map arrangement data
+ E2A0C to  E610B = Map palettes
+ E610C to  E6209 = Compressed map arrangement data
+ E620A to  E62FC = Compressed map arrangement data
+ E62FD to  E63EF = *** UNKNOWN - Compressed data ***
+ E63F0 to  E64DD = *** UNKNOWN - Compressed data ***
+ E64DE to  E65C9 = *** UNKNOWN - Compressed data ***
+ E65CA to  E66B2 = *** UNKNOWN - Compressed data ***
+ E66B3 to  E6796 = *** UNKNOWN - Compressed data ***
+ E6797 to  E6878 = Compressed map [20] data
+ E6879 to  E695A = Compressed map arrangement data
+ E695B to  E6A3A = Map palettes
+ E6A3B to  E6B14 = Compressed map arrangement data
+ E6B15 to  E6BE6 = *** UNKNOWN - Compressed data ***
+ E6BE7 to  E6CB7 = *** UNKNOWN - Compressed data ***
+ E6CB8 to  E6D81 = Compressed map [20] data
+ E6D82 to  E6E4B = Compressed map arrangement data
+ E6E4C to  E6F12 = Compressed map arrangement data
+ E6F13 to  E6FD4 = *** UNKNOWN - Compressed data ***
+ E6FD5 to  E7095 = Compressed map arrangement data
+ E7096 to  E7BD5 = Map palettes
+ E7BD6 to  E7C95 = Compressed map arrangement data
+ E7C96 to  E7D4F = Compressed map arrangement data
+ E7D50 to  E7E09 = Compressed map arrangement data
+ E7E0A to  E7EC2 = Compressed map arrangement data
+ E7EC3 to  E7F78 = Compressed map arrangement data
+ E7F79 to  E7FF9 = Compressed map arrangement data
+ E7FFA to  E7FFF = Unused
+
+
+
+ F0000 to  F00B3 = *** UNKNOWN - Compressed data ***
+ F00B4 to  F0167 = *** UNKNOWN - Compressed data ***
+ F0168 to  F0217 = *** UNKNOWN - Compressed data ***
+ F0218 to  F02C6 = *** UNKNOWN - Compressed data ***
+ F02C7 to  F0374 = *** UNKNOWN - Compressed data ***
+ F0375 to  F0422 = *** UNKNOWN - Compressed data ***
+ F0423 to  F04CD = Compressed map arrangement data
+ F04CE to  F0578 = Compressed map arrangement data
+ F0579 to  F0620 = *** UNKNOWN - Compressed data ***
+ F0621 to  F06C5 = Compressed map arrangement data
+ F06C6 to  F076A = *** UNKNOWN - Compressed data ***
+ F076B to  F080F = *** UNKNOWN - Compressed data ***
+ F0810 to  F08B1 = *** UNKNOWN - Compressed data ***
+ F08B2 to  F0952 = *** UNKNOWN - Compressed data ***
+ F0953 to  F09F2 = Map palettes
+ F09F3 to  F0A8D = *** UNKNOWN - Compressed data ***
+ F0A8E to  F0B27 = Compressed map [20] data
+ F0B28 to  F0BC1 = *** UNKNOWN - Compressed data ***
+ F0BC2 to  F0C5A = Compressed map [20] data
+ F0C5B to  F0CF3 = *** UNKNOWN - Compressed data ***
+ F0CF4 to  F0D8B = Compressed map arrangement data
+ F0D8C to  F0E23 = Compressed map arrangement data
+ F0E24 to  F0EB6 = Compressed map arrangement data
+ F0EB7 to  F0F46 = *** UNKNOWN - Compressed data ***
+ F0F47 to  F0FD0 = *** UNKNOWN - Compressed data ***
+ F0FD1 to  F1059 = Compressed map [20] data
+ F105A to  F10E1 = Compressed map arrangement data
+ F10E2 to  F1169 = *** UNKNOWN - Compressed data ***
+ F116A to  F11EA = *** UNKNOWN - Compressed data ***
+ F11EB to  F136A = Map palettes
+ F136B to  F13D6 = *** UNKNOWN - Compressed data ***
+ F13D7 to  F1442 = *** UNKNOWN - Compressed data ***
+ F1443 to  F14AE = *** UNKNOWN - Compressed data ***
+ F14AF to  F1512 = *** UNKNOWN - Compressed data ***
+ F1513 to  F1575 = *** UNKNOWN - Compressed data ***
+ F1576 to  F15D8 = *** UNKNOWN - Compressed data ***
+ F15D9 to  F1698 = Map palettes
+ F1699 to  F16F7 = *** UNKNOWN - Compressed data ***
+ F16F8 to  F1755 = Compressed map arrangement data
+ F1756 to  F17AE = *** UNKNOWN - Compressed data ***
+ F17AF to  F17F5 = Compressed map arrangement data
+ F17F6 to  F1838 = Compressed map arrangement data
+ F1839 to  F187B = *** UNKNOWN - Compressed data ***
+ F187C to  F18FB = Map palettes
+ F18FC to  F193A = *** UNKNOWN - Compressed data ***
+ F193B to  F1977 = *** UNKNOWN - Compressed data ***
+ F1978 to  F19B3 = Compressed map [20] data
+ F19B4 to  F19EC = *** UNKNOWN - Compressed data ***
+ F19ED to  F1A20 = Compressed map arrangement data
+ F1A21 to  F1A54 = *** UNKNOWN - Compressed data ***
+ F1A55 to  F1A7E = *** UNKNOWN - Compressed data ***
+ F1A7F to  F1C9E = Map palettes
+ F1C9F to  F1CAC = *** UNKNOWN - Compressed data ***
+ F1CAD to  F1CBA = *** UNKNOWN - Compressed data ***
+ F1CBB to  F1CC8 = *** UNKNOWN - Compressed data ***
+ F1CC9 to  F7FFF = Unused
+
+
+
+ FEB20 to  FFFFF = Unused
+100000 to 100B00 = Map metadata
+100B01 to 103F98 = Compressed map graphics
+103F99 to 107301 = Compressed map graphics
+107302 to 107E4C = Compressed map [20] data
+107E4D to 107FFE = Compressed map arrangement data
+          107FFF = Unused
+
+
+
+110000 to 113117 = Compressed map graphics
+113118 to 1160EA = Compressed map graphics
+1160EB to 116C02 = Compressed map [20] data
+116C03 to 1176E3 = Music - (restart)
+1176E4 to 117FE1 = Compressed map arrangement data
+
+
+
+120000 to 122F38 = Compressed map graphics
+122F39 to 125E38 = Compressed map graphics
+125E39 to 1268F2 = Compressed map [20] data
+1268F3 to 12738B = Compressed map [20] data
+12738C to 127E0F = Compressed map [20] data
+127E10 to 127FFB = Compressed map arrangement data
+127FFC to 127FFF = Unused
+
+
+1281A4 to 1283A3 = Item name pointers (used by shops and the inventory menu; these point to the 0xC9xx command preceding the item name)
+1283A4 to 1285A3 = Item name pointers (used when opening chests containing items; these point directly to the item names)
+1285A4 to 128EA3 = Item names
+128EA4 to 129033 = Item description pointers
+129034 to 12A422 = Item descriptions
+
+12A449 to 12A45A = Store "no merchandise" text pointers
+12A45B to 12A53C = Store "no merchandise" text
+
+12A550 to 12A561 = Store "greeting" text pointers
+12A562 to 12A65D = Store "greeting" text
+
+12A669 to 12A67A = Store "instruction" text pointers
+12A67B to 12A791 = Store "instruction" text
+
+12A7A9 to 12A7BA = Store "no money" text pointers
+12A7BB to 12A8BC = Store "no money" text
+
+12A8C9 to 12A8DA = Store "no space" text pointers <-- No free inventory spaces? Or already having 9 of the desired item?
+12A8DB to 12A9E6 = Store "no space" text
+
+12A9F2 to 12AA03 = Store "purchase query" text pointers
+12AA04 to 12AADF = Store "purchase query" text
+
+12BC4B to 12BD9C = World Map region data <-- 14-byte entries. first two bytes are region name pointers, last four bytes are blank
+12BD9D to 12BE4E = World Map region names
+
+12C5CD to 12C5FE = [D2 ##] text compression dictionary pointers
+12C5FF to 12C792 = [D2 ##] text compression dictionary
+12C793 to 12C992 = [E5 ##] text compression dictionary pointers
+12C993 to 12D2BA = [E5 ##] text compression dictionary
+12D2BB to 12D4BA = [E6 ##] text compression dictionary pointers
+12D4BB to 12DE0F = [E6 ##] text compression dictionary
+
+12EBF1 to 12EC0E = Magirock costs for rings and pins
+
+12EC40 to 12FFFF = Unused
+130000 to 132ED1 = Compressed map graphics
+132ED2 to 135D7F = Compressed map graphics
+135D80 to 136774 = Compressed map [20] data
+136775 to 137157 = Compressed map [20] data
+137158 to 137B0B = Compressed map [20] data
+137B0C to 137FEA = Compressed map arrangement data
+
+
+
+13E400 to 13FFFF = Unused
+140000 to 142EAC = Compressed map graphics
+142EAD to 14383F = Compressed map [20] data
+143840 to 1441C2 = Compressed map arrangement data
+1441C3 to 144B3C = Compressed map arrangement data
+144B3D to 145459 = Compressed map [20] data
+14545A to 145D42 = Compressed map arrangement data
+145D43 to 14661F = Compressed map arrangement data
+146620 to 146ED3 = Compressed map arrangement data
+146ED4 to 147775 = Compressed map arrangement data
+147776 to 147FB0 = Compressed map arrangement data
+
+
+
+150000 to 150823 = Compressed map arrangement data
+150824 to 150FB9 = Compressed map arrangement data
+150FBA to 15165F = Compressed map arrangement data
+151660 to 151D04 = Compressed map arrangement data
+151D05 to 152395 = Compressed map arrangement data
+152396 to 152A20 = *** UNKNOWN - Compressed data ***
+152A21 to 15306A = Compressed map arrangement data
+15306B to 1536A0 = Compressed map arrangement data
+1536A1 to 153CCC = *** UNKNOWN - Compressed data ***
+153CCD to 1542A5 = Compressed map arrangement data
+1542A6 to 15481C = Compressed map arrangement data
+15481D to 154D89 = Compressed map arrangement data
+154D8A to 1552C0 = Compressed map arrangement data
+1552C1 to 1557DB = Compressed map arrangement data
+1557DC to 155CD8 = Compressed map arrangement data
+155CD9 to 1561AB = Compressed map arrangement data
+1561AC to 156674 = Compressed map arrangement data
+156675 to 156B3C = Compressed map arrangement data
+156B3D to 156FF9 = Compressed map arrangement data
+156FFA to 1574B5 = Compressed map arrangement data
+1574B6 to 157965 = Compressed map arrangement data
+157966 to 157E00 = Compressed map arrangement data
+157E01 to 157FFF = Compressed map arrangement data
+
+
+
+15EB20 to 15FFFF = Unused
+160000 to 16047B = Compressed map arrangement data
+16047C to 1608F7 = Compressed map arrangement data
+1608F8 to 160D6B = *** UNKNOWN - Compressed data ***
+160D6C to 1611D2 = Compressed map arrangement data
+1611D3 to 161635 = Compressed map arrangement data
+161636 to 161A84 = *** UNKNOWN - Compressed data ***
+161A85 to 161EC2 = Compressed map arrangement data
+161EC3 to 1622E7 = *** UNKNOWN - Compressed data ***
+1622E8 to 162701 = Compressed map arrangement data
+162702 to 162B06 = Compressed map arrangement data
+162B07 to 162EFC = Compressed map arrangement data
+162EFD to 1632EF = *** UNKNOWN - Compressed data ***
+1632F0 to 1636DF = Compressed map arrangement data
+1636E0 to 163ACA = Compressed map arrangement data
+163ACB to 163EA6 = *** UNKNOWN - Compressed data ***
+163EA7 to 16427D = Compressed map arrangement data
+16427E to 16464F = Compressed map arrangement data
+164650 to 164A1C = *** UNKNOWN - Compressed data ***
+164A1D to 164DD4 = Compressed map arrangement data
+164DD5 to 16518B = Compressed map arrangement data
+16518C to 165534 = *** UNKNOWN - Compressed data ***
+165535 to 1658DC = Compressed map arrangement data
+1658DD to 165C81 = Compressed map arrangement data
+165C82 to 16601C = Compressed map arrangement data
+16601D to 1663B1 = Compressed map arrangement data
+1663B2 to 16673E = *** UNKNOWN - Compressed data ***
+16673F to 166ABE = Compressed map arrangement data
+166ABF to 166E3D = *** UNKNOWN - Compressed data ***
+166E3E to 1671B0 = *** UNKNOWN - Compressed data ***
+1671B1 to 167521 = *** UNKNOWN - Compressed data ***
+167522 to 16788F = Compressed map arrangement data
+167890 to 167BF1 = *** UNKNOWN - Compressed data ***
+167BF2 to 167F52 = Compressed map arrangement data
+167F53 to 167FFE = Compressed map [20] data
+          167FFF = Unused
+
+
+
+170000 to 17035B = *** UNKNOWN - Compressed data ***
+17035C to 1706A7 = Compressed map arrangement data
+1706A8 to 1709E3 = *** UNKNOWN - Compressed data ***
+1709E4 to 170D18 = *** UNKNOWN - Compressed data ***
+170D19 to 171042 = Compressed map arrangement data
+171043 to 17136C = Compressed map arrangement data
+17136D to 171694 = Compressed map arrangement data
+171695 to 1719B8 = Compressed map arrangement data
+1719B9 to 171CDA = Compressed map arrangement data
+171CDB to 171FF8 = Compressed map arrangement data
+171FF9 to 172315 = *** UNKNOWN - Compressed data ***
+172316 to 17262C = Compressed map arrangement data
+17262D to 172935 = *** UNKNOWN - Compressed data ***
+172936 to 172C3B = Compressed map arrangement data
+172C3C to 172F31 = Compressed map arrangement data
+172F32 to 173225 = Compressed map arrangement data
+173226 to 173518 = Compressed map arrangement data
+173519 to 173806 = Compressed map arrangement data
+173807 to 173AED = Compressed map arrangement data
+173AEE to 173DCE = Compressed map arrangement data
+173DCF to 1740A1 = Compressed map arrangement data
+1740A2 to 174373 = Compressed map arrangement data
+174374 to 17463A = Compressed map arrangement data
+17463B to 1748FD = Compressed map arrangement data
+1748FE to 174BBE = Compressed map arrangement data
+174BBF to 174E77 = Compressed map arrangement data
+174E78 to 17512E = Compressed map arrangement data
+17512F to 1753E3 = Compressed map arrangement data
+1753E4 to 175697 = *** UNKNOWN - Compressed data ***
+175698 to 175945 = Compressed map arrangement data
+175946 to 175BEF = *** UNKNOWN - Compressed data ***
+175BF0 to 175E98 = *** UNKNOWN - Compressed data ***
+175E99 to 176140 = Compressed map arrangement data
+176141 to 1763E5 = *** UNKNOWN - Compressed data ***
+1763E6 to 176683 = Compressed map arrangement data
+176684 to 17691D = Compressed map arrangement data
+17691E to 176BB0 = Compressed map arrangement data
+176BB1 to 176E42 = Compressed map arrangement data
+176E43 to 1770C9 = *** UNKNOWN - Compressed data ***
+1770CA to 17734E = Compressed map arrangement data
+17734F to 1775C1 = *** UNKNOWN - Compressed data ***
+1775C2 to 177831 = Compressed map arrangement data
+177832 to 177A9F = Compressed map arrangement data
+177AA0 to 177D0A = *** UNKNOWN - Compressed data ***
+177D0B to 177F68 = Compressed map arrangement data
+177F69 to 177FF4 = Compressed map arrangement data
+177FF5 to 177FFF = Unused
+
+
+
+17E6A0 to 17FFFF = Unused
+
+181000 to 18125B = Compressed map arrangement data
+18125C to 1814A7 = Compressed map arrangement data
+1814A8 to 1816EE = *** UNKNOWN - Compressed data ***
+1816EF to 181933 = *** UNKNOWN - Compressed data ***
+181934 to 181B75 = Compressed map arrangement data
+181B76 to 181DB1 = *** UNKNOWN - Compressed data ***
+181DB2 to 181FE7 = Compressed map arrangement data
+181FE8 to 182214 = *** UNKNOWN - Compressed data ***
+182215 to 18243C = Compressed map arrangement data
+18243D to 182664 = *** UNKNOWN - Compressed data ***
+182665 to 182886 = Compressed map arrangement data
+182887 to 182A9F = *** UNKNOWN - Compressed data ***
+182AA0 to 182CB0 = *** UNKNOWN - Compressed data ***
+182CB1 to 182EB5 = Compressed map arrangement data
+182EB6 to 1830B7 = *** UNKNOWN - Compressed data ***
+1830B8 to 1832B7 = Compressed map arrangement data
+1832B8 to 1834B5 = Compressed map arrangement data
+1834B6 to 1836AE = *** UNKNOWN - Compressed data ***
+1836AF to 1838A6 = Compressed map arrangement data
+1838A7 to 183A9D = *** UNKNOWN - Compressed data ***
+183A9E to 183C91 = Compressed map arrangement data
+183C92 to 183E7A = *** UNKNOWN - Compressed data ***
+183E7B to 18405B = *** UNKNOWN - Compressed data ***
+18405C to 18423A = *** UNKNOWN - Compressed data ***
+18423B to 184416 = *** UNKNOWN - Compressed data ***
+184417 to 1845F0 = *** UNKNOWN - Compressed data ***
+1845F1 to 1847C9 = Compressed map arrangement data
+1847CA to 1849A0 = *** UNKNOWN - Compressed data ***
+1849A1 to 184B76 = *** UNKNOWN - Compressed data ***
+184B77 to 184D4B = *** UNKNOWN - Compressed data ***
+184D4C to 184F1B = *** UNKNOWN - Compressed data ***
+184F1C to 1850E9 = *** UNKNOWN - Compressed data ***
+1850EA to 1852B2 = *** UNKNOWN - Compressed data ***
+1852B3 to 185478 = *** UNKNOWN - Compressed data ***
+185479 to 185639 = *** UNKNOWN - Compressed data ***
+18563A to 1857F4 = *** UNKNOWN - Compressed data ***
+1857F5 to 1859A1 = Compressed map arrangement data
+1859A2 to 185B4D = *** UNKNOWN - Compressed data ***
+185B4E to 185CF8 = *** UNKNOWN - Compressed data ***
+185CF9 to 185EA1 = Compressed map arrangement data
+185EA2 to 186047 = *** UNKNOWN - Compressed data ***
+186048 to 1861E6 = Compressed map arrangement data
+1861E7 to 186384 = *** UNKNOWN - Compressed data ***
+186385 to 18651D = *** UNKNOWN - Compressed data ***
+18651E to 1866B0 = *** UNKNOWN - Compressed data ***
+1866B1 to 186841 = Compressed map arrangement data
+186842 to 1869D2 = Compressed map arrangement data
+1869D3 to 186B63 = *** UNKNOWN - Compressed data ***
+186B64 to 186CF3 = *** UNKNOWN - Compressed data ***
+186CF4 to 186E82 = Compressed map arrangement data
+186E83 to 187011 = *** UNKNOWN - Compressed data ***
+187012 to 18719C = *** UNKNOWN - Compressed data ***
+18719D to 187325 = Compressed map arrangement data
+187326 to 1874AD = *** UNKNOWN - Compressed data ***
+1874AE to 187634 = *** UNKNOWN - Compressed data ***
+187635 to 1877BA = Compressed map arrangement data
+1877BB to 187936 = Compressed map arrangement data
+187937 to 187AB0 = *** UNKNOWN - Compressed data ***
+187AB1 to 187C28 = *** UNKNOWN - Compressed data ***
+187C29 to 187D9F = *** UNKNOWN - Compressed data ***
+187DA0 to 187F0E = *** UNKNOWN - Compressed data ***
+187F0F to 187FF6 = Compressed map arrangement data
+187FF7 to 187FFF = Unused
+
+
+
+18E3C0 to 18FFFF = Unused
+
+
+
+19D04D to 19D4E6 = Store data
+
+1A0BE0 to 1A0D4C = *** UNKNOWN - Compressed data ***
+1A0D4D to 1A0EB7 = *** UNKNOWN - Compressed data ***
+1A0EB8 to 1A1021 = *** UNKNOWN - Compressed data ***
+1A1022 to 1A1189 = *** UNKNOWN - Compressed data ***
+1A118A to 1A12EB = Compressed map arrangement data
+1A12EC to 1A1449 = Compressed map arrangement data
+1A144A to 1A15A4 = *** UNKNOWN - Compressed data ***
+1A15A5 to 1A16FA = *** UNKNOWN - Compressed data ***
+1A16FB to 1A184E = *** UNKNOWN - Compressed data ***
+1A184F to 1A19A1 = *** UNKNOWN - Compressed data ***
+1A19A2 to 1A1AF3 = *** UNKNOWN - Compressed data ***
+1A1AF4 to 1A1C40 = *** UNKNOWN - Compressed data ***
+1A1C41 to 1A1D8D = *** UNKNOWN - Compressed data ***
+1A1D8E to 1A1ED6 = Compressed map arrangement data
+1A1ED7 to 1A201A = *** UNKNOWN - Compressed data ***
+1A201B to 1A2156 = Compressed map arrangement data
+1A2157 to 1A2291 = *** UNKNOWN - Compressed data ***
+1A2292 to 1A23CC = *** UNKNOWN - Compressed data ***
+1A23CD to 1A2504 = *** UNKNOWN - Compressed data ***
+1A2505 to 1A262E = *** UNKNOWN - Compressed data ***
+1A262F to 1A2756 = Compressed map arrangement data
+1A2757 to 1A287C = *** UNKNOWN - Compressed data ***
+1A287D to 1A299C = *** UNKNOWN - Compressed data ***
+1A299D to 1A2ABC = *** UNKNOWN - Compressed data ***
+1A2ABD to 1A2BD7 = Compressed map arrangement data
+1A2BD8 to 1A2CE8 = Compressed map arrangement data
+1A2CE9 to 1A2DF8 = *** UNKNOWN - Compressed data ***
+1A2DF9 to 1A2F07 = *** UNKNOWN - Compressed data ***
+1A2F08 to 1A3014 = *** UNKNOWN - Compressed data ***
+1A3015 to 1A311F = *** UNKNOWN - Compressed data ***
+1A3120 to 1A322A = *** UNKNOWN - Compressed data ***
+1A322B to 1A3332 = *** UNKNOWN - Compressed data ***
+1A3333 to 1A3438 = *** UNKNOWN - Compressed data ***
+1A3439 to 1A353C = *** UNKNOWN - Compressed data ***
+1A353D to 1A3639 = *** UNKNOWN - Compressed data ***
+1A363A to 1A372B = Compressed map [20] data
+1A372C to 1A3812 = Compressed map [20] data
+1A3813 to 1A38F8 = *** UNKNOWN - Compressed data ***
+1A38F9 to 1A39D9 = Compressed map arrangement data
+1A39DA to 1A3ABA = *** UNKNOWN - Compressed data ***
+1A3ABB to 1A3B9B = *** UNKNOWN - Compressed data ***
+1A3B9C to 1A3C7B = Compressed map arrangement data
+1A3C7C to 1A3D5A = *** UNKNOWN - Compressed data ***
+1A3D5B to 1A3E2D = Compressed map [20] data
+1A3E2E to 1A3EF3 = Compressed map arrangement data
+1A3EF4 to 1A3FB6 = *** UNKNOWN - Compressed data ***
+1A3FB7 to 1A4AF6 = Map palettes
+1A4AF7 to 1A4BB6 = Compressed map [20] data
+1A4BB7 to 1A4C75 = Compressed map arrangement data
+1A4C76 to 1A4D31 = Compressed map [20] data
+1A4D32 to 1A4DEB = *** UNKNOWN - Compressed data ***
+1A4DEC to 1A4EA4 = *** UNKNOWN - Compressed data ***
+1A4EA5 to 1A4F5C = Compressed map [20] data
+1A4F5D to 1A5010 = *** UNKNOWN - Compressed data ***
+1A5011 to 1A50C2 = *** UNKNOWN - Compressed data ***
+1A50C3 to 1A516E = *** UNKNOWN - Compressed data ***
+1A516F to 1A5217 = Compressed map [20] data
+1A5218 to 1A52C0 = Compressed map arrangement data
+1A52C1 to 1A5368 = *** UNKNOWN - Compressed data ***
+1A5369 to 1A540C = *** UNKNOWN - Compressed data ***
+1A540D to 1A54AF = Compressed map [20] data
+1A54B0 to 1A5551 = *** UNKNOWN - Compressed data ***
+1A5552 to 1A55F1 = *** UNKNOWN - Compressed data ***
+1A55F2 to 1A568D = *** UNKNOWN - Compressed data ***
+1A568E to 1A5716 = Compressed map arrangement data
+1A5717 to 1A5799 = *** UNKNOWN - Compressed data ***
+1A579A to 1A5818 = *** UNKNOWN - Compressed data ***
+1A5819 to 1A5896 = *** UNKNOWN - Compressed data ***
+1A5897 to 1A58FA = Compressed map arrangement data
+1A58FB to 1A595D = Compressed map [20] data
+1A595E to 1A59BF = *** UNKNOWN - Compressed data ***
+1A59C0 to 1A5A1A = *** UNKNOWN - Compressed data ***
+1A5A1B to 1A5A6F = *** UNKNOWN - Compressed data ***
+1A5A70 to 1A5ABE = *** UNKNOWN - Compressed data ***
+1A5ABF to 1A5B0B = Compressed map arrangement data
+1A5B0C to 1A5B55 = *** UNKNOWN - Compressed data ***
+1A5B56 to 1A5B9E = *** UNKNOWN - Compressed data ***
+1A5B9F to 1A5BE2 = *** UNKNOWN - Compressed data ***
+1A5BE3 to 1A5C1F = *** UNKNOWN - Compressed data ***
+1A5C20 to 1A5C58 = *** UNKNOWN - Compressed data ***
+1A5C59 to 1A5C87 = *** UNKNOWN - Compressed data ***
+1A5C88 to 1A5CB5 = *** UNKNOWN - Compressed data ***
+1A5CB6 to 1A5CE2 = *** UNKNOWN - Compressed data ***
+1A5CE3 to 1A5D05 = Compressed map arrangement data
+
+1A5E00 to 1A7FFF = Unused
+1A8000 to 1A91C7 = Map metadata
+
+
+
+1B0000 to 1B13CB = Map metadata
+
+
+
+1C0000 to 1C691F = *** UNKNOWN - Compressed data ***
+1C6920 to 1C7FF7 = *** UNKNOWN - Compressed data ***
+1C7FF8 to 1C7FFF = Unused
+
+1CB607 to 1CCFAA = Compressed map graphics
+1CCFAB to 1CCFFC = Compressed map [20] data
+
+1CFDB4 to 1CFFFD = Music - Fanfare
+1CFFFE to 1CFFFF = Unused
+1D0000 to 1D5763 = *** UNKNOWN - Compressed data ***
+1D5764 to 1D7BF4 = Compressed map graphics
+1D7BF5 to 1D7FF0 = Compressed map arrangement data
+1D7FF1 to 1D7FFF = Unused
+
+1D86E0 to 1DA6DF = Uncompressed graphics
+
+1DFBE0 to 1DFFF9 = Compressed map arrangement data
+1DFFFA to 1DFFFF = Unused
+1E0000 to 1E45FD = *** UNKNOWN - Compressed data ***
+1E45FE to 1E77B4 = Compressed map graphics
+1E77B5 to 1E7FEC = Compressed map arrangement data
+
+
+
+1EF6AB to 1EFFFB = Music - Underground
+1EFFFC to 1EFFFF = Unused
+1F0000 to 1F4319 = *** UNKNOWN - Compressed data ***
+1F431A to 1F7174 = Compressed map graphics
+1F7175 to 1F7EBB = *** UNKNOWN - Compressed data ***
+1F7EBC to 1F7FFE = Compressed map arrangement data
+          1F7FFF = Unused
+1F8000 to 1FC1E5 = Compressed map graphics
+1FC1E6 to 1FFDE6 = Compressed map graphics
+1FFDE7 to 1FFFFF = Music - An Omen
+200000 to 203FFF = Uncompressed graphics (8BPP)
+204000 to 206DBE = *** UNKNOWN - Compressed data ***
+
+207DBF to 207FFC = Compressed map arrangement data
+207FFD to 207FFF = Unused
+
+20885E to 20C85D = Uncompressed graphics
+20C85E to 20FA37 = Compressed map graphics
+20FA38 to 20FFE0 = Music - Royd
+20FFE1 to 20FFFE = Compressed map arrangement data
+          20FFFF = Unused
+210000 to 212B5E = *** UNKNOWN - Compressed data ***
+212B5F to 2155D6 = Compressed map graphics
+2155D7 to 217FCD = *** UNKNOWN - Compressed data ***
+217FCE to 217FFE = Compressed map arrangement data
+          217FFF = Unused
+218000 to 21FFFF = Uncompressed graphics
+220000 to 2229C4 = *** UNKNOWN - Compressed data ***
+2229C5 to 22531D = Compressed map graphics
+22531E to 2276CC = *** UNKNOWN - Compressed data ***
+2276CD to 227FFB = Compressed map [20] data
+227FFC to 227FFF = Unused
+228000 to 22FFFF = Uncompressed graphics
+230000 to 23236B = *** UNKNOWN - Compressed data ***
+23236C to 23430E = *** UNKNOWN - Compressed data ***
+23430F to 235DD4 = *** UNKNOWN - Compressed data ***
+235DD5 to 23777D = *** UNKNOWN - Compressed data ***
+23777E to 237FF1 = Compressed map arrangement data
+237FF2 to 237FFF = Unused
+238000 to 23FFFF = Uncompressed graphics
+240000 to 241950 = Compressed map graphics
+241951 to 24327D = Compressed map graphics
+24327E to 244B94 = Compressed map graphics
+244B95 to 24642B = *** UNKNOWN - Compressed data ***
+24642C to 247BFB = Compressed map graphics
+247BFC to 247FD4 = Compressed map arrangement data
+247FD5 to 247FFD = Compressed map [20] data
+247FFE to 247FFF = Unused
+248000 to 24BFFF = Uncompressed graphics
+
+24F97C to 24FFC6 = Compressed map arrangement data
+
+250000 to 25170F = Compressed map graphics
+251710 to 252DC3 = *** UNKNOWN - Compressed data ***
+252DC4 to 2543D2 = *** UNKNOWN - Compressed data ***
+2543D3 to 2559BC = Compressed map graphics
+2559BD to 256F93 = Compressed map graphics
+256F94 to 257F15 = *** UNKNOWN - Compressed data ***
+257F16 to 257FF4 = Compressed map arrangement data
+257FF5 to 257FFF = Unused
+258000 to 25B11C = Compressed map graphics
+25B11D to 25E221 = Compressed map graphics
+25E222 to 25FF82 = Compressed map graphics
+25FF83 to 25FFFF = Music - (no music)
+260000 to 2615CE = Compressed map graphics
+2615CF to 262B89 = *** UNKNOWN - Compressed data ***
+262B8A to 26413E = Compressed map graphics
+26413F to 2656E1 = *** UNKNOWN - Compressed data ***
+2656E2 to 266C7F = Compressed map graphics
+266C80 to 267FF4 = Compressed map graphics
+267FF5 to 267FFF = Unused
+268000 to 26A1E3 = Music - Return to Mother Earth
+
+26C278 to 26E277 = Uncompressed graphics
+26E278 to 26FFD4 = *** UNKNOWN - Compressed, allegedly map graphics, but doesn't look graphical ***
+26FFD5 to 26FFFE = Compressed map [20] data
+          26FFFF = Unused
+270000 to 27155C = Compressed map graphics
+27155D to 272A57 = *** UNKNOWN - Compressed data ***
+272A58 to 273CFB = *** UNKNOWN - Compressed data ***
+273CFC to 274B9E = *** UNKNOWN - Compressed data ***
+274B9F to 275755 = *** UNKNOWN - Compressed data ***
+275756 to 2762DB = *** UNKNOWN - Compressed data ***
+2762DC to 276E60 = *** UNKNOWN - Compressed data ***
+276E61 to 2779DF = Compressed map [20] data
+2779E0 to 277FFE = Compressed map arrangement data
+          277FFF = Unused
+278000 to 279FFF = Uncompressed graphics
+
+27BEC7 to 27DCA5 = Compressed map graphics
+
+27F9C7 to 27FFE2 = Music - Revival of Animals
+27FFE3 to 27FFF0 = Compressed map [20] data
+27FFF1 to 27FFFF = Unused
+280000 to 280B76 = Compressed map graphics
+280B77 to 2816E5 = Compressed map [20] data
+2816E6 to 2821E1 = *** UNKNOWN - Compressed data ***
+2821E2 to 282C9C = *** UNKNOWN - Compressed data ***
+282C9D to 283722 = Compressed map arrangement data
+283723 to 28411E = Compressed map [20] data
+28411F to 284AF8 = Compressed map arrangement data
+284AF9 to 2854B2 = Compressed map arrangement data
+2854B3 to 285E15 = Compressed map [20] data
+285E16 to 286754 = *** UNKNOWN - Compressed data ***
+286755 to 28706C = Compressed map arrangement data
+28706D to 287983 = Compressed map arrangement data
+287984 to 287FF6 = Compressed map arrangement data
+287FF7 to 287FFF = Unused
+288000 to 289C6F = *** UNKNOWN - Compressed, allegedly map graphics, but doesn't look graphical ***
+
+28D447 to 28EF9A = Music - Final Battle
+
+28FF9B to 28FFFE = Compressed map [20] data
+          28FFFF = Unused
+290000 to 2908DC = Compressed map arrangement data
+2908DD to 291167 = Compressed map arrangement data
+291168 to 29198E = Compressed map arrangement data
+
+29218F to 29296D = Compressed map arrangement data
+29296E to 293103 = Compressed map arrangement data
+293104 to 293896 = Compressed map arrangement data
+293897 to 294008 = Compressed map arrangement data
+294009 to 294778 = Compressed map arrangement data
+294779 to 294EA6 = Compressed map arrangement data
+294EA7 to 2955D4 = Compressed map arrangement data
+2955D5 to 295D01 = Compressed map arrangement data
+295D02 to 29641E = Compressed map arrangement data
+29641F to 296B00 = Compressed map arrangement data
+296B01 to 2971D5 = Compressed map arrangement data
+2971D6 to 2978A0 = *** UNKNOWN - Compressed data ***
+2978A1 to 297F62 = *** UNKNOWN - Compressed data ***
+297F63 to 297FED = Compressed map arrangement data
+297FEE to 297FFF = Unused
+298000 to 29972A = Compressed map graphics
+
+29AD42 to 29C2F3 = Music - Zue
+
+29D7B0 to 29EC65 = Music - Light and Darkness
+29EC66 to 29FF85 = Music - Light Side Field
+29FF86 to 29FFFE = Compressed map arrangement data
+          29FFFF = Unused
+2A0000 to 2A06BC = Compressed map arrangement data
+2A06BD to 2A0D5A = Compressed map arrangement data
+2A0D5B to 2A13E3 = Compressed map [20] data
+2A13E4 to 2A1A26 = Compressed map [20] data
+2A1A27 to 2A2065 = *** UNKNOWN - Compressed data ***
+2A2066 to 2A269A = Compressed map arrangement data
+2A269B to 2A2CCA = Compressed map [20] data
+2A2CCB to 2A32F2 = Compressed map arrangement data
+2A32F3 to 2A390E = Compressed map arrangement data
+2A390F to 2A3F19 = Compressed map [20] data
+2A3F1A to 2A4520 = Compressed map [20] data
+2A4521 to 2A4B23 = Compressed map arrangement data
+2A4B24 to 2A5121 = Compressed map [20] data
+2A5122 to 2A571D = Compressed map [20] data
+2A571E to 2A5D0E = Compressed map arrangement data
+2A5D0F to 2A62F2 = Compressed map arrangement data
+2A62F3 to 2A68D5 = Compressed map arrangement data
+2A68D6 to 2A6EAE = Compressed map arrangement data
+2A6EAF to 2A747B = Compressed map arrangement data
+2A747C to 2A7A1F = Compressed map [20] data
+2A7A20 to 2A7FC3 = Compressed map [20] data
+2A7FC4 to 2A7FFC = Compressed map arrangement data
+2A7FFD to 2A7FFF = Unused
+
+2A9404 to 2AA7E0 = Music - Fight Against Powerful Enemies
+2AA7E1 to 2AE7E0 = Uncompressed graphics
+
+2AF7E1 to 2AFFEB = Compressed map [20] data
+
+2B0000 to 2B059F = Compressed map arrangement data
+2B05A0 to 2B0B3A = Compressed map [20] data
+2B0B3B to 2B10D3 = Compressed map [20] data
+2B10D4 to 2B1669 = Compressed map [20] data
+2B166A to 2B1BED = *** UNKNOWN - Compressed data ***
+2B1BEE to 2B2159 = *** UNKNOWN - Compressed data ***
+2B215A to 2B26B5 = Compressed map arrangement data
+2B26B6 to 2B2BE8 = Compressed map arrangement data
+2B2BE9 to 2B3112 = Compressed map arrangement data
+2B3113 to 2B3633 = Compressed map arrangement data
+2B3634 to 2B3B4D = *** UNKNOWN - Compressed data ***
+2B3B4E to 2B4061 = Compressed map arrangement data
+2B4062 to 2B4570 = Compressed map arrangement data
+2B4571 to 2B4A67 = Compressed map arrangement data
+2B4A68 to 2B4F4D = Compressed map arrangement data
+2B4F4E to 2B5411 = Compressed map arrangement data
+2B5412 to 2B58CD = Compressed map arrangement data
+2B58CE to 2B5D86 = Compressed map arrangement data
+2B5D87 to 2B622D = Compressed map arrangement data
+2B622E to 2B66C5 = *** UNKNOWN - Compressed data ***
+2B66C6 to 2B6B5C = Compressed map arrangement data
+2B6B5D to 2B6FEC = *** UNKNOWN - Compressed data ***
+2B6FED to 2B7472 = *** UNKNOWN - Compressed data ***
+2B7473 to 2B78F5 = Compressed map [20] data
+2B78F6 to 2B7D5B = Compressed map arrangement data
+2B7D5C to 2B7FE3 = Compressed map arrangement data
+2B7FE4 to 2B7FFF = Unused
+
+2B9000 to 2B9EC9 = Compressed map graphics
+2B9E9D to 2BAD38 = Music - The Gaia Stone
+2BAD39 to 2BBAF4 = Music - Town
+2BBAF5 to 2BC8A0 = Compressed map arrangement data
+2BC8A1 to 2BD624 = Music - Top of Saint Mountain
+2BD625 to 2BE34D = Compressed map graphics
+2BE34E to 2BF02E = Music - Laboratory
+2BF02F to 2BFCFD = Compressed map graphics
+2BFCFE to 2BFFFC = Compressed map arrangement data
+2BFFFD to 2BFFFF = Unused
+2C0000 to 2C045B = Compressed map arrangement data
+2C045C to 2C08B3 = Compressed map arrangement data
+2C08B4 to 2C0D01 = Compressed map arrangement data
+2C0D02 to 2C112A = *** UNKNOWN - Compressed data ***
+2C112B to 2C154D = Compressed map arrangement data
+2C154E to 2C1923 = Compressed map arrangement data
+2C1924 to 2C1CF6 = Compressed map arrangement data
+2C1CF7 to 2C20B7 = Compressed map arrangement data
+2C20B8 to 2C2471 = Compressed map arrangement data
+2C2472 to 2C2814 = Compressed map arrangement data
+2C2815 to 2C2B8F = Compressed map arrangement data
+2C2B90 to 2C2F08 = Compressed map arrangement data
+2C2F09 to 2C327D = *** UNKNOWN - Compressed data ***
+2C327E to 2C35E4 = Compressed map arrangement data
+2C35E5 to 2C3914 = Compressed map arrangement data
+2C3915 to 2C3C40 = Compressed map arrangement data
+2C3C41 to 2C3F50 = Compressed map arrangement data
+2C3F51 to 2C4256 = Compressed map arrangement data
+2C4257 to 2C4547 = Compressed map arrangement data
+2C4548 to 2C482D = Compressed map arrangement data
+2C482E to 2C4B01 = Compressed map arrangement data
+2C4B02 to 2C4DC7 = Compressed map arrangement data
+2C4DC8 to 2C508B = Compressed map arrangement data
+2C508C to 2C534F = Compressed map arrangement data
+2C5350 to 2C55FC = Compressed map arrangement data
+2C55FD to 2C58A7 = Compressed map arrangement data
+2C58A8 to 2C5B1D = Compressed map arrangement data
+2C5B1E to 2C5D91 = Compressed map [20] data
+2C5D92 to 2C6001 = *** UNKNOWN - Compressed data ***
+2C6002 to 2C626C = Compressed map arrangement data
+2C626D to 2C64D2 = Compressed map arrangement data
+2C64D3 to 2C6735 = Compressed map arrangement data
+2C6736 to 2C698C = Compressed map arrangement data
+2C698D to 2C6BE1 = Compressed map arrangement data
+2C6BE2 to 2C6E2D = Compressed map arrangement data
+2C6E2E to 2C7079 = Compressed map arrangement data
+2C707A to 2C72BB = Compressed map arrangement data
+2C72BC to 2C74F8 = Compressed map arrangement data
+2C74F9 to 2C7734 = *** UNKNOWN - Compressed data ***
+2C7735 to 2C795F = Compressed map arrangement data
+2C7960 to 2C7B75 = Compressed map arrangement data
+2C7B76 to 2C7D84 = *** UNKNOWN - Compressed data ***
+2C7D85 to 2C7F93 = *** UNKNOWN - Compressed data ***
+2C7F94 to 2C7FFE = Compressed map [20] data
+          2C7FFF = Unused
+2C8000 to 2C8C81 = Music - Ever Green
+2C8C82 to 2C9890 = Music - Hometown
+2C9891 to 2CA41B = Music - Flying to the Sky
+2CA41C to 2CAF7B = Compressed map [20] data
+2CAF7C to 2CBA42 = Compressed map graphics
+2CBA43 to 2CC505 = Compressed map [20] data
+2CC506 to 2CCF99 = Compressed map arrangement data
+2CCF9A to 2CD9D7 = Compressed map graphics
+2CD9D8 to 2CE408 = Music - Revival of Human Being
+
+2CF824 to 2CFFF7 = Compressed map [20] data
+2CFFF8 to 2CFFFF = Unused
+2D0000 to 2D020B = *** UNKNOWN - Compressed data ***
+2D020C to 2D0415 = Compressed map arrangement data
+
+2D0816 to 2D0A13 = Compressed map arrangement data
+2D0A14 to 2D0C08 = Compressed map arrangement data
+2D0C09 to 2D0DF1 = *** UNKNOWN - Compressed data ***
+2D0DF2 to 2D0FD8 = Compressed map arrangement data
+2D0FD9 to 2D11BD = Compressed map arrangement data
+
+2D157E to 2D174D = Compressed map arrangement data
+
+2D1E4E to 2D1FFC = Compressed map arrangement data
+2D1FFD to 2D21AB = Compressed map arrangement data
+
+2D234C to 2D24E7 = Compressed map arrangement data
+2D24E8 to 2D2676 = Compressed map arrangement data
+2D2677 to 2D2800 = Compressed map arrangement data
+2D2801 to 2D298A = Compressed map arrangement data
+2D298B to 2D2B10 = *** UNKNOWN - Compressed data ***
+2D2B11 to 2D2C91 = *** UNKNOWN - Compressed data ***
+2D2C92 to 2D2E08 = Compressed map arrangement data
+2D2E09 to 2D2F6C = Compressed map arrangement data
+2D2F6D to 2D30CC = *** UNKNOWN - Compressed data ***
+2D30CD to 2D322B = *** UNKNOWN - Compressed data ***
+2D322C to 2D3384 = *** UNKNOWN - Compressed data ***
+2D3385 to 2D34D6 = *** UNKNOWN - Compressed data ***
+2D34D7 to 2D3614 = Compressed map arrangement data
+2D3615 to 2D3742 = *** UNKNOWN - Compressed data ***
+2D3743 to 2D385F = Compressed map arrangement data
+2D3860 to 2D397C = Compressed map arrangement data
+2D397D to 2D3A91 = Compressed map arrangement data
+
+2D3F81 to 2D405D = Compressed map arrangement data
+2D405E to 2D4138 = Compressed map arrangement data
+2D4139 to 2D420A = Compressed map arrangement data
+2D420B to 2D42D8 = Compressed map arrangement data
+2D42D9 to 2D439D = Compressed map [20] data
+2D439E to 2D4461 = Compressed map [20] data
+2D4462 to 2D4524 = Compressed map [20] data
+2D4525 to 2D45E5 = Compressed map arrangement data
+2D45E6 to 2D5965 = Map palettes
+
+2D5D0F to 2D5DC0 = Compressed map [20] data
+2D5DC1 to 2D5E68 = Compressed map [20] data
+2D5E69 to 2D5F0F = Compressed map arrangement data
+
+2D6150 to 2D61C7 = Compressed map arrangement data
+2D61C8 to 2D623B = Compressed map [20] data
+2D623C to 2D62AF = Compressed map arrangement data
+2D62B0 to 2D6322 = Compressed map [20] data
+2D6323 to 2D6393 = Compressed map [20] data
+2D6394 to 2D6401 = Compressed map [20] data
+2D6402 to 2D646F = Compressed map [20] data
+2D6470 to 2D64DD = Compressed map arrangement data
+2D64DE to 2D6544 = Compressed map arrangement data
+2D6545 to 2D65AA = Compressed map [20] data
+2D65AB to 2D660D = Compressed map [20] data
+2D660E to 2D666A = Compressed map [20] data
+2D666B to 2D66C6 = Compressed map [20] data
+
+2D6747 to 2D677B = Compressed map [20] data
+2D677C to 2D67A3 = Compressed map arrangement data
+2D67A4 to 2D67C8 = Compressed map arrangement data
+2D67C9 to 2D67EC = Compressed map arrangement data
+2D67ED to 2D6810 = Compressed map arrangement data
+
+2D6A00 to 2D7FFF = Unused
+
+2D8B4E to 2D9542 = Compressed map arrangement data
+2D9543 to 2D9EE3 = *** UNKNOWN - Compressed data ***
+2D9EE4 to 2DA865 = Music - Southern Rhythm
+2DA866 to 2DB1DB = Music - Call at a Port
+2DB1DC to 2DBB3F = Compressed map arrangement data
+2DBB40 to 2DC482 = Compressed map arrangement data
+2DC483 to 2DCDBC = Compressed map [20] data
+2DCDBD to 2DD6DE = Music - Wandering Spirits
+2DD6DF to 2DDFF1 = Music - Perel
+2DDFF2 to 2DE8F9 = Music - Dark Side Field
+
+2DF1E2 to 2DFABF = Music - Tower of Trial
+2DFAC0 to 2DFFFC = Compressed map arrangement data
+2DFFFD to 2DFFFF = Unused
+2E0000 to 2E0C46 = Map metadata
+2E0C47 to 2E3ADE = Compressed map graphics
+2E3ADF to 2E6556 = Compressed map graphics
+2E6557 to 2E7F74 = *** UNKNOWN - Compressed data ***
+
+2E8000 to 2E88BF = *** UNKNOWN - Compressed data ***
+2E88C0 to 2E9172 = Compressed map arrangement data
+2E9173 to 2E9A01 = Music - Willful Lion
+2E9A02 to 2EA280 = Music - The Castle of Dragoon
+2EA281 to 2EAAC6 = Compressed map arrangement data
+
+
+
+2EFACA to 2EFFFB = Compressed map arrangement data
+2EFFFC to 2EFFFF = Unused
+2F0000 to 2F46BF = *** UNKNOWN - Compressed data ***
+2F46C0 to 2F6C91 = *** UNKNOWN - Compressed data ***
+2F6C92 to 2F7D55 = *** UNKNOWN - Compressed data ***
+2F7D56 to 2F7FFC = Compressed map arrangement data
+2F7FFD to 2F7FFF = Unused
+
+
+
+2FC000 to 2FC7E3 = Compressed map [20] data
+2FC7E4 to 2FCF63 = Music - Amusement
+2FCF64 to 2FD688 = Music - Elle
+2FD689 to 2FDD88 = Music - Lhasa
+2FDD89 to 2FE466 = Music - Sanctuary
+2FE467 to 2FEB40 = Music - Freedom
+2FEB41 to 2FF219 = Music - Castle
+2FF21A to 2FF8D0 = Compressed map arrangement data
+2FF8D1 to 2FFF81 = Music - Fyda
+2FFF82 to 2FFFFD = Compressed map arrangement data
+2FFFFE to 2FFFFF = Unused
+300000 to 3067EB = *** UNKNOWN - Compressed data ***
+3067EC to 307DF6 = Compressed map graphics
+307DF7 to 307FF8 = Compressed map arrangement data
+307FF9 to 307FFF = Unused
+308000 to 3086AE = Compressed map arrangement data
+3086AF to 308CF1 = Compressed map arrangement data
+308CF2 to 30932D = Compressed map [20] data
+30932E to 309969 = Compressed map [20] data
+
+309F77 to 30A582 = Compressed map arrangement data
+30A583 to 30AB8D = Music - Prime Blue
+30AB8E to 30D58D = Uncompressed graphics
+30D58E to 30DB8A = Compressed map arrangement data
+30DB8B to 30E163 = Compressed map [20] data
+30E164 to 30E6FD = Compressed map arrangement data
+30E6FE to 30EC6D = *** UNKNOWN - Compressed data ***
+30EC6E to 30F1D8 = Music - Nomads In a Desert
+30F1D9 to 30F740 = Music - Rest
+30F741 to 30FCA7 = *** UNKNOWN - Compressed data ***
+
+310000 to 317CDE = *** UNKNOWN - Compressed data ***
+317CDF to 317FFB = Compressed map arrangement data
+317FFC to 317FFF = Unused
+318000 to 318545 = Compressed map arrangement data
+
+318A6A to 318F7F = Compressed map [20] data
+318F80 to 319495 = Compressed map arrangement data
+319496 to 31999C = Music - Intro ~ The Thirteenth Hour
+31999D to 319EA0 = Music - Unforeseen Occurrence
+319EA1 to 31A39C = Music - Neotokio
+31A39D to 31A863 = Music - Shopping
+31A864 to 31AD19 = Music - Race in Mushrooms
+31AD1A to 31B1C9 = Compressed map arrangement data
+31B1CA to 31B661 = Compressed map [20] data
+31B662 to 31BAEE = Compressed map [20] data
+31BAEF to 31BF76 = Compressed map arrangement data
+31BF77 to 31C3E6 = Compressed map arrangement data
+31C3E7 to 31C854 = Music - Yomi
+
+31CCAE to 31D0F8 = Compressed map arrangement data
+31D0F9 to 31D526 = Compressed map arrangement data
+
+31D951 to 31DD65 = Compressed map arrangement data
+31DD66 to 31E16C = Music - Dr. Beruga
+31E16D to 31E570 = Compressed map arrangement data
+31E571 to 31F570 = Uncompressed graphics
+31F571 to 31F968 = Compressed map arrangement data
+31F969 to 31FD58 = Compressed map arrangement data
+
+320000 to 326D8E = *** UNKNOWN - Compressed data ***
+326D8F to 327CD8 = *** UNKNOWN - Compressed data ***
+327CD9 to 327FF2 = Compressed map arrangement data
+
+3283EF to 3287D8 = Compressed map arrangement data
+
+328BBD to 328F98 = Compressed map graphics
+328F99 to 32935D = Compressed map [20] data
+32935E to 329702 = Compressed map arrangement data
+329703 to 329A9F = Music - Green Returns
+329AA0 to 329E2D = Compressed map arrangement data
+329E2E to 32A1B2 = Compressed map arrangement data
+32A1B3 to 32A534 = Compressed map arrangement data
+
+32A895 to 32ABC6 = Compressed map arrangement data
+32ABC7 to 32AEF0 = Compressed map arrangement data
+32AEF1 to 32B212 = Compressed map arrangement data
+32B213 to 32B530 = Compressed map arrangement data
+32B531 to 32B848 = *** UNKNOWN - Compressed data ***
+
+32BE5B to 32C158 = Music - Open the Door
+
+32C455 to 32C741 = Music - Awakening of Earth
+32C742 to 32CA26 = Compressed map arrangement data
+32CA27 to 32CD03 = Compressed map arrangement data
+
+32CFE0 to 32D2AE = Compressed map [20] data
+32D2AF to 32D563 = Compressed map [20] data
+
+32D819 to 32DAC1 = Compressed map arrangement data
+32DAC2 to 32DD50 = Compressed map arrangement data
+32DD51 to 32DFDF = Music - Revival of Plants
+32DFE0 to 32E26B = Compressed map arrangement data
+
+32E4F4 to 32E76B = Compressed map [20] data
+32E76C to 32E9E0 = Compressed map arrangement data
+32E9E1 to 32EC52 = Compressed map arrangement data
+
+32EEC3 to 32F129 = Compressed map arrangement data
+32F12A to 32F385 = Music - Mysterious Pit
+32F386 to 32F5E0 = Compressed map arrangement data
+32F5E1 to 32F83A = Compressed map arrangement data
+
+32FA93 to 32FCD5 = Compressed map arrangement data
+32FCD6 to 32FF14 = Compressed map arrangement data
+32FF15 to 32FFF4 = Map palettes
+32FFF5 to 32FFFF = Unused
+330000 to 336E38 = *** UNKNOWN - Compressed data ***
+336E39 to 337C20 = Compressed map graphics
+337C21 to 337FD3 = Compressed map arrangement data
+
+338000 to 338230 = *** UNKNOWN - Compressed data ***
+338231 to 338460 = Compressed map arrangement data
+338461 to 33867B = Compressed map arrangement data
+33867C to 338895 = Compressed map arrangement data
+
+338AA6 to 338CB5 = Music - Revival of Birds
+338CB6 to 338EC4 = Music - Good Night...
+338EC5 to 3390CE = Compressed map arrangement data
+3390CF to 3392D3 = Compressed map arrangement data
+3392D4 to 339AD3 = Uncompressed graphics
+339AD4 to 339CC7 = Compressed map arrangement data
+
+339EB3 to 33A09C = Compressed map arrangement data
+33A09D to 33A286 = Compressed map arrangement data
+
+33A470 to 33A657 = Compressed map arrangement data
+33A658 to 33A83A = Compressed map arrangement data
+33A83B to 33AA14 = Compressed map arrangement data
+33AA15 to 33ABEA = Music - Entrance
+33ABEB to 33ADBD = Compressed map arrangement data
+33ADBE to 33AF89 = Compressed map arrangement data
+33AF8A to 33B151 = Compressed map arrangement data
+33B152 to 33B312 = Compressed map arrangement data
+33B313 to 33B4D1 = Compressed map arrangement data
+33B4D2 to 33B68B = Compressed map arrangement data
+33B68C to 33B845 = Music - My Beloved Loire
+33B846 to 33B9E3 = Compressed map arrangement data
+33B9E4 to 33BB6A = Compressed map arrangement data
+33BB6B to 33BCED = Compressed map [20] data
+33BCEE to 33BE6B = Compressed map arrangement data
+33BE6C to 33BFDD = Compressed map arrangement data
+
+33C564 to 33C6B4 = Compressed map arrangement data
+33C6B5 to 33C803 = Compressed map arrangement data
+33C804 to 33C951 = Music - Defeat
+33C952 to 33CA99 = Music - Save Data
+33CA9A to 33CBDE = Music - Present
+33CBDF to 33CD1E = Compressed map arrangement data
+33CD1F to 33CE5D = Compressed map [20] data
+
+33CF9A to 33D0D1 = Compressed map arrangement data
+
+33D206 to 33D339 = Music - Intro ~ The Earth's Heart
+33D33A to 33D459 = Compressed map arrangement data
+33D45A to 33D570 = Compressed map arrangement data
+33D571 to 33D685 = Compressed map [20] data
+33D686 to 33D796 = Compressed map arrangement data
+33D797 to 33D8A2 = Compressed map arrangement data
+33D8A3 to 33D9A8 = *** UNKNOWN - Compressed data ***
+33D9A9 to 33DAAC = Compressed map arrangement data
+33DAAD to 33DBAE = Compressed map arrangement data
+
+33DDB2 to 33DEB1 = Map palettes
+33DEB2 to 33DFB1 = Compressed map arrangement data
+
+33E0B2 to 33E1A7 = Compressed map arrangement data
+33E1A8 to 33E29A = Compressed map arrangement data
+33E29B to 33E38D = Compressed map arrangement data
+33E38E to 33E47A = Compressed map arrangement data
+33E47B to 33E55A = Map palettes
+33E55B to 33E632 = Compressed map arrangement data
+33E633 to 33E703 = Compressed map [20] data
+33E704 to 33E7CE = Compressed map arrangement data
+33E7CF to 33E898 = Compressed map arrangement data
+33E899 to 33E95D = Compressed map [20] data
+33E95E to 33EA21 = Compressed map arrangement data
+
+33EAE6 to 33FFE5 = Map palettes
+
+340000 to 344BD5 = *** UNKNOWN - Compressed data ***
+344BD6 to 34711A = *** UNKNOWN - Compressed data ***
+34711B to 347E49 = *** UNKNOWN - Compressed data ***
+
+348000 to 34823F = Map palettes
+348240 to 3482FE = Compressed map arrangement data
+3482FF to 3483A7 = Compressed map [20] data
+3483A8 to 34844A = *** UNKNOWN - Compressed data ***
+34844B to 3484EC = Compressed map arrangement data
+3484ED to 34858D = Compressed map arrangement data
+34858E to 34862C = Compressed map [20] data
+34862D to 3486C5 = Compressed map [20] data
+3486C6 to 34875E = Compressed map arrangement data
+34875F to 3487EF = Compressed map arrangement data
+3487F0 to 34887F = Compressed map arrangement data
+348880 to 34890D = Compressed map arrangement data
+
+34899A to 348A25 = Music - Rebirth
+348A26 to 348AAF = Compressed map arrangement data
+
+348BBE to 348C35 = Compressed map [20] data
+348C36 to 348CAD = Compressed map [20] data
+348CAE to 348D21 = Compressed map arrangement data
+348D22 to 348D91 = Compressed map arrangement data
+348D92 to 348DF8 = Compressed map [20] data
+348DF9 to 348E5E = Compressed map [20] data
+348E5F to 348EC0 = Compressed map arrangement data
+
+348F1D to 348F6E = Compressed map arrangement data
+348F6F to 348FC0 = Compressed map arrangement data
+348FC1 to 34900B = Compressed map arrangement data
+34900C to 349054 = Compressed map arrangement data
+349055 to 34909A = Compressed map arrangement data
+34909B to 34915A = Map palettes
+
+349183 to 3491C2 = Map palettes
+
+349200 to 34FFFF = Unused
+350000 to 357FFF = Uncompressed graphics (8BPP)
+358000 to 359000 = Map metadata
+359001 to 35C68F = Compressed map graphics
+35C690 to 35FA55 = Compressed map graphics
+35FA56 to 35FFD3 = Compressed map [20] data
+
+360000 to 362533 = *** UNKNOWN - Compressed data ***
+362534 to 364623 = Compressed map graphics
+364624 to 3663F0 = Compressed map graphics
+3663F1 to 367FB9 = *** UNKNOWN - Compressed data ***
+367FBA to 367FFE = Compressed map [20] data
+          367FFF = Unused
+368000 to 36BFFF = Uncompressed font graphics (English, 2BPP)
+36C000 to 36F2F9 = Compressed map graphics
+36F2FA to 36FFB0 = *** UNKNOWN - Compressed data ***
+
+370000 to 3719C6 = *** UNKNOWN - Compressed data ***
+3719C7 to 372FB2 = *** UNKNOWN - Compressed data ***
+372FB3 to 374561 = Compressed map graphics
+374562 to 375A8F = Compressed map graphics
+375A90 to 376E65 = *** UNKNOWN - Compressed data ***
+376E66 to 377B49 = Compressed map graphics
+377B4A to 377FF3 = *** UNKNOWN - Compressed data ***
+377FF4 to 377FFF = Unused
+378000 to 37FFFF = Uncompressed font graphics (Japanese, 2BPP)
+380000 to 380C0B = *** UNKNOWN - Compressed data ***
+380C0C to 38180D = Compressed map graphics
+38180E to 3822D4 = Compressed map [20] data
+3822D5 to 382D8F = Compressed map graphics (Contains a hand-drawn message in Japanese)
+382D90 to 3837F3 = *** UNKNOWN - Compressed data ***
+3837F4 to 384248 = *** UNKNOWN - Compressed data ***
+384249 to 384C9C = *** UNKNOWN - Compressed data ***
+384C9D to 38569D = Compressed map graphics
+38569E to 386062 = Compressed map arrangement data
+386063 to 386A01 = *** UNKNOWN - Compressed data ***
+386A02 to 387364 = Compressed map [20] data
+387365 to 387CB4 = Compressed map arrangement data
+387CB5 to 387FFB = Compressed map arrangement data
+387FFC to 387FFF = Unused
+388000 to 38FFFF = Uncompressed font graphics (Japanese, 2BPP)
+390000 to 390915 = *** UNKNOWN - Compressed data ***
+390916 to 391211 = *** UNKNOWN - Compressed data ***
+391212 to 391AC1 = *** UNKNOWN - Compressed data ***
+391AC2 to 39234B = Compressed map arrangement data
+39234C to 392BC1 = Compressed map arrangement data
+392BC2 to 3933BF = Compressed map arrangement data
+3933C0 to 393BB5 = Compressed map arrangement data
+393BB6 to 394388 = Compressed map arrangement data
+394389 to 394B28 = Compressed map arrangement data
+394B29 to 395261 = *** UNKNOWN - Compressed data ***
+395262 to 395970 = Compressed map arrangement data
+395971 to 396069 = Compressed map arrangement data
+39606A to 39675D = *** UNKNOWN - Compressed data ***
+39675E to 396E0F = Compressed map [20] data
+396E10 to 397464 = *** UNKNOWN - Compressed data ***
+397465 to 397AAB = Compressed map arrangement data
+397AAC to 397FD7 = Compressed map [20] data
+397FD8 to 397FFC = Compressed map [20] data
+397FFD to 397FFF = Unused
+398000 to 39877F = Uncompressed font graphics (Japanese, 2BPP)
+398780 to 39B8D5 = Compressed map graphics
+39B8D6 to 39E2E1 = Compressed map graphics
+39E2E2 to 39FF71 = Compressed sprite graphics
+39FF72 to 39FFFC = Compressed map arrangement data
+39FFFD to 39FFFF = Unused
+3A0000 to 3A0637 = Compressed map arrangement data
+3A0638 to 3A0C69 = Compressed map arrangement data
+3A0C6A to 3A128D = Compressed map graphics
+3A128E to 3A18A4 = Compressed map arrangement data
+3A18A5 to 3A1E9B = Compressed map [20] data
+3A1E9C to 3A2492 = *** UNKNOWN - Compressed data ***
+3A2493 to 3A2A7F = Compressed map arrangement data
+3A2A80 to 3A3043 = Compressed map [20] data
+3A3044 to 3A35D7 = Compressed map arrangement data
+3A35D8 to 3A3B6A = Compressed map arrangement data
+3A3B6B to 3A40FA = Compressed map [20] data
+3A40FB to 3A4688 = *** UNKNOWN - Compressed data ***
+3A4689 to 3A4C0A = *** UNKNOWN - Compressed data ***
+3A4C0B to 3A518B = *** UNKNOWN - Compressed data ***
+3A518C to 3A56F1 = Compressed map arrangement data
+3A56F2 to 3A5BBA = Compressed map arrangement data
+3A5BBB to 3A607B = *** UNKNOWN - Compressed data ***
+3A607C to 3A6512 = Compressed map arrangement data
+3A6513 to 3A69A7 = *** UNKNOWN - Compressed data ***
+3A69A8 to 3A6E3B = *** UNKNOWN - Compressed data ***
+3A6E3C to 3A72CE = *** UNKNOWN - Compressed data ***
+3A72CF to 3A7761 = *** UNKNOWN - Compressed data ***
+3A7762 to 3A7BF2 = *** UNKNOWN - Compressed data ***
+3A7BF3 to 3A7FFC = Compressed map arrangement data
+3A7FFD to 3A7FFF = Unused
+3A8000 to 3A8BB6 = Sound sample 00 (16-bit length value and BRR data)
+3A8BB7 to 3A976D = Sound sample 01 (16-bit length value and BRR data)
+3A976E to 3A9F2B = Sound sample 02 (16-bit length value and BRR data)
+3A9F2C to 3AA5E4 = Sound sample 03 (16-bit length value and BRR data)
+3AA5E5 to 3AB579 = Sound sample 04 (16-bit length value and BRR data)
+3AB57A to 3AB962 = Sound sample 05 (16-bit length value and BRR data)
+3AB963 to 3AC129 = Sound sample 06 (16-bit length value and BRR data)
+3AC12A to 3AC18E = Sound sample 07 (16-bit length value and BRR data)
+3AC18F to 3AC5E3 = Sound sample 08 (16-bit length value and BRR data)
+3AC5E4 to 3ACBA9 = Sound sample 09 (16-bit length value and BRR data)
+3ACBAA to 3ADB35 = Sound sample 0A (16-bit length value and BRR data)
+3ADB36 to 3ADB91 = Sound sample 0B (16-bit length value and BRR data)
+3ADB92 to 3ADBDB = Sound sample 0C (16-bit length value and BRR data)
+3ADBDC to 3AEF57 = Sound sample 0D (16-bit length value and BRR data)
+3AEF58 to 3AFFFF = Sound sample 0E (16-bit length value and BRR data) (Split sample: latter half at 3B8000)
+3B0000 to 3B0476 = *** UNKNOWN - Compressed data ***
+3B0477 to 3B08BE = Compressed map arrangement data
+3B08BF to 3B0D02 = *** UNKNOWN - Compressed data ***
+3B0D03 to 3B1143 = Compressed map arrangement data
+3B1144 to 3B1582 = Compressed map arrangement data
+3B1583 to 3B19B8 = Compressed map arrangement data
+3B19B9 to 3B1DEC = Compressed map arrangement data
+3B1DED to 3B2201 = Compressed map arrangement data
+3B2202 to 3B2612 = Compressed map arrangement data
+3B2613 to 3B2A19 = Compressed map arrangement data
+3B2A1A to 3B2E0E = Compressed map arrangement data
+3B2E0F to 3B31FB = Compressed map arrangement data
+3B31FC to 3B35AA = Compressed map arrangement data
+3B35AB to 3B394A = Compressed map [20] data
+3B394B to 3B3CD2 = Compressed map arrangement data
+3B3CD3 to 3B4047 = *** UNKNOWN - Compressed data ***
+3B4048 to 3B43B6 = Compressed map arrangement data
+3B43B7 to 3B4723 = Compressed map arrangement data
+3B4724 to 3B4A86 = Compressed map arrangement data
+3B4A87 to 3B4DD5 = Compressed map arrangement data
+3B4DD6 to 3B5119 = Compressed map arrangement data
+3B511A to 3B545A = *** UNKNOWN - Compressed data ***
+3B545B to 3B5791 = Compressed map arrangement data
+3B5792 to 3B5AC4 = Compressed map arrangement data
+3B5AC5 to 3B5DCA = Compressed map [20] data
+3B5DCB to 3B60CA = Compressed map arrangement data
+3B60CB to 3B63C6 = Compressed map arrangement data
+3B63C7 to 3B66C0 = Compressed map arrangement data
+3B66C1 to 3B69B9 = Compressed map arrangement data
+3B69BA to 3B6C9E = Compressed map arrangement data
+3B6C9F to 3B6F7E = Compressed map [20] data
+3B6F7F to 3B7252 = Compressed map arrangement data
+3B7253 to 3B7523 = Compressed map arrangement data
+3B7524 to 3B77F1 = Compressed map arrangement data
+3B77F2 to 3B7ABC = Compressed map arrangement data
+3B7ABD to 3B7D7F = *** UNKNOWN - Compressed data ***
+3B7D80 to 3B7FF4 = *** UNKNOWN - Compressed data ***
+3B7FF5 to 3B7FFF = Unused
+3B8000 to 3B9014 = Sound sample 0E (16-bit length value and BRR data) (Split sample: former half at 3AEF58)
+3B9015 to 3B9163 = Sound sample 0F (16-bit length value and BRR data)
+3B9164 to 3B9408 = Sound sample 10 (16-bit length value and BRR data)
+3B9409 to 3B98C0 = Sound sample 11 (16-bit length value and BRR data)
+3B98C1 to 3BA5FA = Sound sample 12 (16-bit length value and BRR data)
+3BA5FB to 3BA926 = Sound sample 13 (16-bit length value and BRR data)
+3BA927 to 3BB4DD = Sound sample 14 (16-bit length value and BRR data)
+3BB4DE to 3BBB0F = Sound sample 15 (16-bit length value and BRR data)
+3BBB10 to 3BBC70 = Sound sample 16 (16-bit length value and BRR data)
+3BBC71 to 3BCDFD = Sound sample 17 (16-bit length value and BRR data)
+3BCDFE to 3BCF4C = Sound sample 18 (16-bit length value and BRR data)
+3BCF4D to 3BD1CD = Sound sample 19 (16-bit length value and BRR data)
+3BD1CE to 3BE174 = Sound sample 1A (16-bit length value and BRR data)
+3BE175 to 3BE1AC = Sound sample 1B (16-bit length value and BRR data)
+3BE1AD to 3BE1FF = Sound sample 1C (16-bit length value and BRR data)
+3BE200 to 3BE6FF = Sound sample 1D (16-bit length value and BRR data)
+3BE700 to 3BEAD6 = Sound sample 1E (16-bit length value and BRR data)
+3BEAD7 to 3BF0E4 = Sound sample 1F (16-bit length value and BRR data)
+3BF0E5 to 3BFEB7 = Sound sample 20 (16-bit length value and BRR data)
+3BFEB8 to 3BFFFF = Sound sample 21 (16-bit length value and BRR data) (Split sample: latter half at 3C8000)
+3C0000 to 3C02C0 = *** UNKNOWN - Compressed data ***
+3C02C1 to 3C0570 = Compressed map [20] data
+3C0571 to 3C0820 = Compressed map arrangement data
+3C0821 to 3C0ACF = Compressed map arrangement data
+3C0AD0 to 3C0D75 = *** UNKNOWN - Compressed data ***
+3C0D76 to 3C1019 = *** UNKNOWN - Compressed data ***
+3C101A to 3C12AF = Compressed map arrangement data
+3C12B0 to 3C1540 = Compressed map arrangement data
+3C1541 to 3C17CE = *** UNKNOWN - Compressed data ***
+3C17CF to 3C1A4F = Compressed map arrangement data
+3C1A50 to 3C1CC2 = Compressed map arrangement data
+3C1CC3 to 3C1F31 = Compressed map arrangement data
+3C1F32 to 3C2196 = Compressed map arrangement data
+3C2197 to 3C23F3 = Compressed map arrangement data
+3C23F4 to 3C2632 = *** UNKNOWN - Compressed data ***
+3C2633 to 3C286B = *** UNKNOWN - Compressed data ***
+3C286C to 3C2AA1 = Compressed map arrangement data
+3C2AA2 to 3C2CD6 = Compressed map arrangement data
+3C2CD7 to 3C2EF8 = Compressed map arrangement data
+3C2EF9 to 3C3112 = Compressed map arrangement data
+3C3113 to 3C332C = Compressed map arrangement data
+3C332D to 3C3544 = Compressed map arrangement data
+3C3545 to 3C3756 = *** UNKNOWN - Compressed data ***
+3C3757 to 3C3956 = Compressed map arrangement data
+
+3C3B57 to 3C3D55 = Compressed map arrangement data
+3C3D56 to 3C3F43 = Compressed map arrangement data
+3C3F44 to 3C4124 = Compressed map arrangement data
+3C4125 to 3C432C = *** UNKNOWN - Compressed data ***
+
+3C4E40 to 3C5019 = Compressed map arrangement data
+3C501A to 3C51DE = Compressed map arrangement data
+3C51DF to 3C539D = Compressed map arrangement data
+3C539E to 3C5558 = Compressed map arrangement data
+3C5559 to 3C5704 = Compressed map arrangement data
+3C5705 to 3C58AD = Compressed map arrangement data
+3C58AE to 3C5A53 = Compressed map arrangement data
+3C5A54 to 3C5BF7 = Compressed map arrangement data
+3C5BF8 to 3C5D97 = Compressed map arrangement data
+3C5D98 to 3C5F30 = Compressed map arrangement data
+3C5F31 to 3C60C8 = Compressed map arrangement data
+3C60C9 to 3C6260 = Compressed map arrangement data
+3C6261 to 3C63F6 = Compressed map [20] data
+3C63F7 to 3C658B = Compressed map arrangement data
+3C658C to 3C671B = Compressed map arrangement data
+3C671C to 3C68AB = *** UNKNOWN - Compressed data ***
+3C68AC to 3C6A39 = Compressed map arrangement data
+3C6A3A to 3C6BC2 = *** UNKNOWN - Compressed data ***
+3C6BC3 to 3C6D48 = Compressed map arrangement data
+3C6D49 to 3C6ECE = Compressed map arrangement data
+3C6ECF to 3C7052 = Compressed map arrangement data
+3C7053 to 3C71CA = Compressed map arrangement data
+3C71CB to 3C732C = *** UNKNOWN - Compressed data ***
+3C732D to 3C748D = Compressed map arrangement data
+3C748E to 3C75E9 = Compressed map arrangement data
+3C75EA to 3C7737 = Compressed map arrangement data
+3C7738 to 3C7881 = Compressed map arrangement data
+3C7882 to 3C79C9 = Compressed map arrangement data
+3C79CA to 3C7B10 = Compressed map arrangement data
+3C7B11 to 3C7C4D = Compressed map arrangement data
+3C7C4E to 3C7D86 = *** UNKNOWN - Compressed data ***
+3C7D87 to 3C7EBE = *** UNKNOWN - Compressed data ***
+3C7EBF to 3C7FF3 = *** UNKNOWN - Compressed data ***
+3C7FF4 to 3C7FFF = Unused
+3C8000 to 3C8783 = Sound sample 21 (16-bit length value and BRR data) (Split sample: former half at 3BFEB8)
+3C8784 to 3C8B12 = Sound sample 22 (16-bit length value and BRR data)
+3C8B13 to 3C8B92 = Sound sample 23 (16-bit length value and BRR data)
+3C8B93 to 3C8BE5 = Sound sample 24 (16-bit length value and BRR data)
+3C8BE6 to 3C96B2 = Sound sample 25 (16-bit length value and BRR data)
+3C96B3 to 3C9B4F = Sound sample 26 (16-bit length value and BRR data)
+3C9B50 to 3C9E2A = Sound sample 27 (16-bit length value and BRR data)
+3C9E2B to 3CA42F = Sound sample 28 (16-bit length value and BRR data)
+3CA430 to 3CA45E = Sound sample 29 (16-bit length value and BRR data)
+3CA45F to 3CA7AE = Sound sample 2A (16-bit length value and BRR data)
+3CA7AF to 3CAAAD = Sound sample 2B (16-bit length value and BRR data)
+3CAAAE to 3CAAE5 = Sound sample 2C (16-bit length value and BRR data)
+3CAAE6 to 3CC0E0 = Sound sample 2D (16-bit length value and BRR data)
+3CC0E1 to 3CC358 = Sound sample 2E (16-bit length value and BRR data)
+3CC359 to 3CC3FC = Sound sample 2F (16-bit length value and BRR data)
+3CC3FD to 3CC473 = Sound sample 30 (16-bit length value and BRR data)
+3CC474 to 3CC4A2 = Sound sample 31 (16-bit length value and BRR data)
+3CC4A3 to 3CC5CD = Sound sample 32 (16-bit length value and BRR data)
+3CC5CE to 3CD415 = Sound sample 33 (16-bit length value and BRR data)
+3CD416 to 3CDBD3 = Sound sample 34 (16-bit length value and BRR data)
+3CDBD4 to 3CDD58 = Sound sample 35 (16-bit length value and BRR data)
+3CDD59 to 3CE165 = Sound sample 36 (16-bit length value and BRR data)
+3CE166 to 3CE305 = Sound sample 37 (16-bit length value and BRR data)
+3CE306 to 3CFFFF = Sound sample 38 (16-bit length value and BRR data) (Split sample: latter half at 3D8000)
+3D0000 to 3D0131 = Compressed map [20] data
+3D0132 to 3D025D = Compressed map arrangement data
+3D025E to 3D0381 = *** UNKNOWN - Compressed data ***
+3D0382 to 3D03A3 = *** UNKNOWN - Compressed data ***
+
+3D0C79 to 3D0D80 = Compressed map arrangement data
+3D0D81 to 3D0E84 = Compressed map arrangement data
+
+3D1279 to 3D136A = Compressed map arrangement data
+3D136B to 3D1455 = Compressed map arrangement data
+3D1456 to 3D1533 = *** UNKNOWN - Compressed data ***
+3D1534 to 3D160C = Compressed map arrangement data
+3D160D to 3D16E2 = Compressed map arrangement data
+3D16E3 to 3D17B8 = Compressed map arrangement data
+3D17B9 to 3D188C = Compressed map arrangement data
+3D188D to 3D1950 = Compressed map arrangement data
+3D1951 to 3D1A13 = Compressed map arrangement data
+3D1A14 to 3D1AD4 = *** UNKNOWN - Compressed data ***
+3D1AD5 to 3D3094 = Map palettes
+3D3095 to 3D314D = Compressed map arrangement data
+3D314E to 3D3200 = *** UNKNOWN - Compressed data ***
+3D3201 to 3D32B2 = Compressed map [20] data
+3D32B3 to 3D3357 = Compressed map arrangement data
+3D3358 to 3D33F3 = Compressed map arrangement data
+3D33F4 to 3D348E = *** UNKNOWN - Compressed data ***
+3D348F to 3D3522 = Compressed map [20] data
+3D3523 to 3D35B4 = *** UNKNOWN - Compressed data ***
+3D35B5 to 3D3644 = *** UNKNOWN - Compressed data ***
+3D3645 to 3D36D3 = Compressed map arrangement data
+3D36D4 to 3D374D = *** UNKNOWN - Compressed data ***
+3D374E to 3D37C5 = Compressed map arrangement data
+3D37C6 to 3D383C = *** UNKNOWN - Compressed data ***
+3D383D to 3D38AF = *** UNKNOWN - Compressed data ***
+3D38B0 to 3D391E = Compressed map arrangement data
+3D391F to 3D3988 = Compressed map [20] data
+3D3989 to 3D39ED = *** UNKNOWN - Compressed data ***
+3D39EE to 3D3A51 = *** UNKNOWN - Compressed data ***
+3D3A52 to 3D3AB4 = *** UNKNOWN - Compressed data ***
+3D3AB5 to 3D3B16 = *** UNKNOWN - Compressed data ***
+3D3B17 to 3D3B77 = *** UNKNOWN - Compressed data ***
+3D3B78 to 3D3BD7 = *** UNKNOWN - Compressed data ***
+3D3BD8 to 3D3C34 = Compressed map [20] data
+3D3C35 to 3D3C8D = *** UNKNOWN - Compressed data ***
+3D3C8E to 3D3CE4 = Compressed map arrangement data
+3D3CE5 to 3D3D38 = *** UNKNOWN - Compressed data ***
+3D3D39 to 3D3D8B = *** UNKNOWN - Compressed data ***
+3D3D8C to 3D3DD9 = *** UNKNOWN - Compressed data ***
+3D3DDA to 3D3E25 = *** UNKNOWN - Compressed data ***
+3D3E26 to 3D3E70 = *** UNKNOWN - Compressed data ***
+3D3E71 to 3D3EB7 = Compressed map [20] data
+3D3EB8 to 3D3EFB = *** UNKNOWN - Compressed data ***
+3D3EFC to 3D3F3D = *** UNKNOWN - Compressed data ***
+3D3F3E to 3D3F7E = Compressed map [20] data
+
+3D3FFF to 3D403D = Compressed map arrangement data
+3D403E to 3D4078 = Compressed map [20] data
+3D4079 to 3D40B1 = Compressed map [20] data
+3D40B2 to 3D40E8 = *** UNKNOWN - Compressed data ***
+3D40E9 to 3D411E = Compressed map [20] data
+3D411F to 3D4151 = *** UNKNOWN - Compressed data ***
+3D4152 to 3D417F = *** UNKNOWN - Compressed data ***
+3D4180 to 3D41AD = *** UNKNOWN - Compressed data ***
+3D41AE to 3D41DB = *** UNKNOWN - Compressed data ***
+3D41DC to 3D4209 = *** UNKNOWN - Compressed data ***
+3D420A to 3D4237 = *** UNKNOWN - Compressed data ***
+3D4238 to 3D4264 = *** UNKNOWN - Compressed data ***
+3D4265 to 3D428D = Compressed map arrangement data
+3D428E to 3D42B2 = Compressed map [20] data
+3D42B3 to 3D42D7 = Compressed map arrangement data
+
+3D43B7 to 3D43D4 = Compressed map arrangement data
+3D43D5 to 3D43EC = Compressed map arrangement data
+
+3D4480 to 3D7FFF = Unused
+3D8000 to 3D8D37 = Sound sample 38 (16-bit length value and BRR data) (Split sample: former half at 3CE306)
+3D8D38 to 3DB0B5 = Compressed map graphics
+3DB0B6 to 3DD3BD = Compressed map graphics
+3DD3BE to 3DF39F = Compressed map graphics
+3DF3A0 to 3DFFE4 = *** UNKNOWN - Compressed data ***
+3DFFE5 to 3DFFF2 = Compressed map [20] data
+3DFFF3 to 3E7FFF = Unused
+3E8000 to 3E995F = Compressed sprite graphics
+3E9960 to 3EB26C = Compressed sprite graphics
+3EB26D to 3ECB74 = Compressed sprite graphics
+3ECB75 to 3EE474 = Compressed sprite graphics
+3EE475 to 3EFD31 = Compressed sprite graphics
+3EFD32 to 3EFFFE = Compressed map arrangement data
+3EFFFF to 3F7FFF = Unused
+3F8000 to 3F9882 = Compressed sprite graphics
+3F9883 to 3FB0FB = Compressed sprite graphics
+3FB0FC to 3FC95A = Compressed sprite graphics
+3FC95B to 3FE1AE = Compressed sprite graphics
+3FE1AF to 3FF9F9 = Compressed sprite graphics
+3FF9FA to 3FFFF7 = Compressed map [20] data
+3FFFF8 to 3FFFFF = Unused

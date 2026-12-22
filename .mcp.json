@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mesen": {
+      "command": "dotnet",
+      "args": [
+        "C:/Work/GaiaMesen/McpHost/bin/Release/net10.0/MesenMcpHost.dll",
+        "--mcp-results-dir=C:/Work/gaia-terranigma-baserom/artifacts/mesen"
+      ]
+    }
+  }
+}
