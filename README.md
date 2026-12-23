@@ -64,3 +64,9 @@ The files in each folder are described in the gaia-core mapping guide (`gaia-cor
 - `gaia-iog-baserom`, `gaia-blazer-baserom`: the other Quintet games, closest in engine.
 - [gaia-analysis](https://github.com/Azarem/gaia-analysis): mapping and audit tools (`@gaialabs/analysis`).
 - `gaia-brainlord-baserom`: another HiROM project with two regions.
+
+## License
+
+Licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`); see [LICENSE](LICENSE).
+
+Game data, and disassembly derived from the ROMs, belong to their respective rights holders and are not covered by this license.
