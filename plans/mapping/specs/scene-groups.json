@@ -1,0 +1,345 @@
+{
+    "_about": "Input of scripts/import/scene-groups.mjs, which writes eu/groups.json. Each group lists id ranges (hex, inclusive; ids without a map metadata entry are skipped). Evidence: the place-name banners of docs/scenes.md (the game's own text) and the warp sweep screenshots (artifacts/warp/sheets/), reviewed 2026-12-22. Ranges are provisional: Phase 6 confirms them from the exits and the scene data. Group names are the banner of the main outdoor scene in lower case, or a neutral name where the game shows none. Ids no range covers go to 'unsorted'; a range overlap is an error.",
+    "groups": [
+        {
+            "group": "system",
+            "prefix": "sy",
+            "description": "Boot, intro, file screen, chapter cards, dream and title scenes",
+            "ranges": [
+                "001-007",
+                "020-024",
+                "026",
+                "123",
+                "129",
+                "140",
+                "1F8",
+                "201-203"
+            ]
+        },
+        {
+            "group": "crysta",
+            "prefix": "cr",
+            "description": "Crysta, the Underworld town (banner $00A), its houses and shops, and the inside of Pandora's Box ($041-$044: Center, Weapons, Armor, Items)",
+            "ranges": [
+                "000",
+                "00A-01F",
+                "025",
+                "03C-044",
+                "05D-05E",
+                "1FC-200",
+                "2C0-2C2",
+                "2C6"
+            ]
+        },
+        {
+            "group": "underworld",
+            "prefix": "uw",
+            "description": "Underworld: Towers 1-5 (banners $100, $107, $10E, $115, $11C) with their floors and guardian rooms, Astarica, the Hole, the Portal",
+            "ranges": [
+                "100-122",
+                "125-128",
+                "12A-12B"
+            ]
+        },
+        {
+            "group": "cavern_12c",
+            "prefix": "cv",
+            "description": "Cavern (banner $12C), the cave after the Portal",
+            "ranges": [
+                "12C-13F"
+            ]
+        },
+        {
+            "group": "evegreen",
+            "prefix": "ev",
+            "description": "Evegreen (banners $046-$048) and the Ra Tree area",
+            "ranges": [
+                "045-049"
+            ]
+        },
+        {
+            "group": "sanctuar",
+            "prefix": "sa",
+            "description": "Sanctuar (banners $04C, $04E), Kingnest ($04D), Windvale ($050-$051)",
+            "ranges": [
+                "04C-051"
+            ]
+        },
+        {
+            "group": "safarium",
+            "prefix": "sf",
+            "description": "Lab ($052), Safarium ($053), Lion Den ($054) and the caves after it",
+            "ranges": [
+                "052-057"
+            ]
+        },
+        {
+            "group": "louran",
+            "prefix": "lo",
+            "description": "Louran (banner $061): the town scenes $060-$070 and the later Louran ($1A4: W Side, Square, E Side, N Side, Cemetery, houses, Ruins $1BD/$1C6)",
+            "ranges": [
+                "060-070",
+                "1A4-1D5"
+            ]
+        },
+        {
+            "group": "tollgate",
+            "prefix": "tg",
+            "description": "Tollgate ($071), Molly's, Crashpad, Poultry, Colo. R ($078)",
+            "ranges": [
+                "071-078"
+            ]
+        },
+        {
+            "group": "lhasa",
+            "prefix": "lh",
+            "description": "Lhasa (banner $079) and its houses",
+            "ranges": [
+                "079-087"
+            ]
+        },
+        {
+            "group": "nomads",
+            "prefix": "nm",
+            "description": "Nomads' ($088), Quatro's ($08C), Caravan ($090) tents",
+            "ranges": [
+                "088-094"
+            ]
+        },
+        {
+            "group": "penginea",
+            "prefix": "pe",
+            "description": "Penginea (banner $095), the igloos",
+            "ranges": [
+                "095-09B"
+            ]
+        },
+        {
+            "group": "loire_castle",
+            "prefix": "lc",
+            "description": "The castle with Quarters, Dining, Library, Chamber, Lounge, Jail, Pantry, Princess, King and two Tower parts ($09C-$0BD)",
+            "ranges": [
+                "09C-0BD"
+            ]
+        },
+        {
+            "group": "loire",
+            "prefix": "lr",
+            "description": "Loire (banners $0BE, $0F0), 1st Ave., 2nd Ave., its houses, shops, Tourist, Police, Jail, Lobby, Bar, Cafe, in its stages; later Loire scenes with Jean's, Winery and the Quintet office easter egg ($328-$32E), Races ($32F)",
+            "ranges": [
+                "0BE-0FF",
+                "320-334"
+            ]
+        },
+        {
+            "group": "grecliff",
+            "prefix": "gc",
+            "description": "Grecliff (banner $147): cliffs and caves",
+            "ranges": [
+                "145-15B"
+            ]
+        },
+        {
+            "group": "zue",
+            "prefix": "zu",
+            "description": "Zue (banner $15E), Altars 1-3 ($16C-$16E), boss room ($170)",
+            "ranges": [
+                "15E-171"
+            ]
+        },
+        {
+            "group": "eklemata",
+            "prefix": "ek",
+            "description": "Eklemata (banner $172): snow fields and ice caves",
+            "ranges": [
+                "172-18B"
+            ]
+        },
+        {
+            "group": "norfest",
+            "prefix": "nf",
+            "description": "Norfest forest (banner $1A2), Bridge ($195)",
+            "ranges": [
+                "190-1A2"
+            ]
+        },
+        {
+            "group": "castle_1d6",
+            "prefix": "ca",
+            "description": "Castle (banner $1D6) with Hall, Library, Storage, Guards, Dining, Kitchen, Royalty, Chapel, Chamber",
+            "ranges": [
+                "1D6-1F3"
+            ]
+        },
+        {
+            "group": "storkolm",
+            "prefix": "st",
+            "description": "Storkolm (banner $1F4) and Elle's house ($1F7)",
+            "ranges": [
+                "1F4-1F7",
+                "1F9-1FB"
+            ]
+        },
+        {
+            "group": "field_areas",
+            "prefix": "fa",
+            "description": "Small overworld sub-areas: Dryvale ($205), Taklama ($206), Gobi ($207), Guiana ($208), Airsrock ($209), Sahara ($27A), Polynese ($2BC), Mush ($2CA), Gumin ($2D2) and the forest, cave and ruin areas between them",
+            "ranges": [
+                "204-209",
+                "27A",
+                "2BC-2BF", "2C3-2C5", "2C7-2E0"
+            ]
+        },
+        {
+            "group": "canyon",
+            "prefix": "cn",
+            "description": "Canyon (banner $212) caves and the Cavern ($21B)",
+            "ranges": [
+                "212-21B"
+            ]
+        },
+        {
+            "group": "tower_21c",
+            "prefix": "tw",
+            "description": "Tower (banner $21C)",
+            "ranges": [
+                "21C-220"
+            ]
+        },
+        {
+            "group": "beruga_lab",
+            "prefix": "bl",
+            "description": "Elevator ($226), Lab 1F ($227) and the lab rooms",
+            "ranges": [
+                "226-231"
+            ]
+        },
+        {
+            "group": "great_lake_caverns",
+            "prefix": "gl",
+            "description": "Waterfall caverns ending in the Hiterodon boss room ($24C)",
+            "ranges": [
+                "23A-24C"
+            ]
+        },
+        {
+            "group": "sewer",
+            "prefix": "sw",
+            "description": "Sewer (banner $24E), Control ($252), Pond ($254)",
+            "ranges": [
+                "24E-256"
+            ]
+        },
+        {
+            "group": "labtower",
+            "prefix": "lt",
+            "description": "Labtower (banner $258)",
+            "ranges": [
+                "258-270"
+            ]
+        },
+        {
+            "group": "airship",
+            "prefix": "as",
+            "description": "Airship outside ($28A-$28C) and the red interior with the security system ($28D-$296)",
+            "ranges": [
+                "28A-296"
+            ]
+        },
+        {
+            "group": "freedom",
+            "prefix": "fr",
+            "description": "Freedom (banners $34B, $356, $36F, $3AA) in its stages: houses, Eddy's, Bell's, Kidsgart, Pub, Inn, shops, Police, Jail, Tourist, Furn., Realtor, Blk Mkt, Stoma's, 3 girls', harbour",
+            "ranges": [
+                "335-38B",
+                "3A9-3AD"
+            ]
+        },
+        {
+            "group": "indus_river",
+            "prefix": "ir",
+            "description": "Indus R (banners $38C, $38D)",
+            "ranges": [
+                "38C-38D"
+            ]
+        },
+        {
+            "group": "litz",
+            "prefix": "lz",
+            "description": "Litz (banners $38E, $399, $3A9 area) in its stages: Church, Merchant, Inn, Hospital, Crafts, Cannery",
+            "ranges": [
+                "38E-3A8"
+            ]
+        },
+        {
+            "group": "nirlake",
+            "prefix": "nl",
+            "description": "Nirlake (banners $3AE, $3BA) and its houses",
+            "ranges": [
+                "3AE-3BA"
+            ]
+        },
+        {
+            "group": "liotto",
+            "prefix": "li",
+            "description": "Liotto (banners $3AB, $3BC): Fortunes, Store, Inn and houses",
+            "ranges": [
+                "3BB-3C6"
+            ]
+        },
+        {
+            "group": "yunkou",
+            "prefix": "yu",
+            "description": "Yunkou (banners $3C8, $3CE): Medicine, Lon's, shops",
+            "ranges": [
+                "3C7-3D7"
+            ]
+        },
+        {
+            "group": "neotokio",
+            "prefix": "nt",
+            "description": "Neotokio (banner $3D8): Police, News, Hotel, Cabaret, Noodles, Pub, Antiques",
+            "ranges": [
+                "3D8-3EA"
+            ]
+        },
+        {
+            "group": "suncoast",
+            "prefix": "sc",
+            "description": "Suncoast (banners $3EC, $3FA) in its stages: Merchant, Tourist, Square, Zoo, Magishop",
+            "ranges": [
+                "3EC-408"
+            ]
+        },
+        {
+            "group": "mosque",
+            "prefix": "mq",
+            "description": "Mosque (banner $40C), Domicile ($410) and houses",
+            "ranges": [
+                "40C-414"
+            ]
+        },
+        {
+            "group": "stopovers",
+            "prefix": "so",
+            "description": "Stopovers (banners $415-$419)",
+            "ranges": [
+                "415-419"
+            ]
+        },
+        {
+            "group": "dark_castle_41e",
+            "prefix": "dc",
+            "description": "Dark stone castle rooms ($41E-$434), no banner",
+            "ranges": [
+                "41E-434"
+            ]
+        },
+        {
+            "group": "unsorted",
+            "prefix": "us",
+            "description": "Every scene id with a map metadata entry that no range above covers (filled by the script); Phase 6 assigns them from their exits",
+            "ranges": []
+        }
+    ]
+}
