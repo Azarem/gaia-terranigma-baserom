@@ -33,13 +33,15 @@
         "extract-jp:lt": "node --env-file-if-exists=.env.local src/index.ts extract-jp --linetracking",
         "rebuild": "node src/index.ts rebuild",
         "rebuild-jp": "node src/index.ts rebuild-jp",
+        "test": "node --env-file-if-exists=.env.local src/index.ts test",
+        "test-jp": "node --env-file-if-exists=.env.local src/index.ts test-jp",
         "merge": "gaia-analysis merge",
         "names": "gaia-analysis names",
         "audit": "gaia-analysis audit",
         "blocks": "gaia-analysis blocks"
     },
     "dependencies": {
-        "@gaialabs/core": "1.0.12"
+        "@gaialabs/core": "1.0.14"
     },
     "devDependencies": {
         "@gaialabs/analysis": "file:../gaia-analysis",

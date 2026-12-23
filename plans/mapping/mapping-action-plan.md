@@ -1,8 +1,10 @@
 # Terranigma (EU) — mapping plan
 
-Status (2026-12-22): Phase 0 (setup) and Phase 1 (all-`Binary` baseline) are done and committed. **Phase 2 done (not committed); Phase 3 next.** The first round is Phases 2–5 (§4). Follows the gaia-core ROM mapping guide (`gaia-core/docs/rom-mapping/`, "the guide"): its rules (README), setup (01), work order and gates (04) and pitfalls (15). The mapping tools and their rules are `@gaialabs/analysis` (`node_modules/@gaialabs/analysis/AGENTS.md`, "the tools guide"); where the guide describes the old per-project tools in `src/`, the tools guide wins. Phase numbers are the guide's (04 §Order of work). Written from the ROMs, `docs/datacrystal/` (Data Crystal ROM map, RAM map, text tables), the gaia-core guide (`gaia-core/docs/rom-mapping/`) and the sibling baseroms (`gaia-brainlord-baserom` for tools and plan format, `gaia-iog-baserom` and `gaia-blazer-baserom` as the closest engines, `gaia-rs1-baserom` for the newest tooling).
+Status (2026-12-23): Phases 0–2 are done and committed. **Phase 3 next.** The byte-exact test is the gate from now on (see below and §0). The first round is Phases 2–5 (§4). Follows the gaia-core ROM mapping guide (`gaia-core/docs/rom-mapping/`, "the guide"): its rules (README), setup (01), work order and gates (04) and pitfalls (15). The mapping tools and their rules are `@gaialabs/analysis` (`node_modules/@gaialabs/analysis/AGENTS.md`, "the tools guide"); where the guide describes the old per-project tools in `src/`, the tools guide wins. Phase numbers are the guide's (04 §Order of work). Written from the ROMs, `docs/datacrystal/` (Data Crystal ROM map, RAM map, text tables), the gaia-core guide (`gaia-core/docs/rom-mapping/`) and the sibling baseroms (`gaia-brainlord-baserom` for tools and plan format, `gaia-iog-baserom` and `gaia-blazer-baserom` as the closest engines, `gaia-rs1-baserom` for the newest tooling).
 
 Goal: every byte of the EU ROM is covered by a `files.json` asset, a typed `blocks.json` part, or the header; every compressed asset extracts decompressed and rebuilds; every scene's asset and actor lists are typed and named; code is split into named, documented modules; WRAM is named. The JP ROM is ported from the EU mapping at the end.
+
+**Two builds (User, 2026-12-23; guide 04 §Byte-exact test, core 1.0.14).** The **byte-exact test** (`npm test`, `npm run test-jp`, core `testByteExact`) rebuilds `extracted/` alone with `pinnedLayout` set in memory, without `baserom/` patches, and must give the original SHA-1: it is the check after every mapping change. The **normal build** (`npm run rebuild`, `config.json` without `pinnedLayout`) is free to differ from the original: it will drop filler, ship assets decompressed and reorganize the ROM into logically grouped, movable blocks. So the mapping must describe the ROM completely enough for the test to pass, while `blocks.json` is organized for the normal build, not to mirror the original order.
 
 Each phase ends with a gate and a suggested commit message. Progress goes in §6 (never delete rows); open questions as `OQ-…` files under `plans/extracted-audit/questions/`.
 
@@ -18,7 +20,7 @@ Each phase ends with a gate and a suggested commit message. Progress goes in §6
 | Tools | `src/index.ts` only extracts and rebuilds (`@gaialabs/core`). Names, notes and blocks change only through `npm run names`, `npm run merge`, `npm run blocks`, and coverage/references come from `npm run audit`: the `gaia-analysis` command of `@gaialabs/analysis` (linked as `file:../gaia-analysis`). Every spec runs with `--dry-run` first; `--region=jp` for Tenchi Souzou; `npx gaia-analysis help <command>` for spec formats. No hand edits or scripts for what these commands do (tools guide, rules 1–2). Game-specific analysis scripts are Node only, in `scripts/analysis/`, read-only; generators that write specs or seed files live in `scripts/import/` (copies kept in `gaia-analysis/games/terranigma/scripts/`, not part of the package). Project rules: `AGENTS.md`. |
 | Facts | Never invent names (places, people, items). Source: the ROM's own text, the manual, a cited guide; otherwise neutral ids plus an `OQ-` row. |
 | Git | The agent never commits or pushes. Each phase ends with a suggested commit message; User commits. No GitHub repository until User asks. |
-| Gate | `npm run extract:lt` → `npm run rebuild` (compare SHA-1) → `npm run merge -- --check` (once code carries address tags) → `npm run names -- --check` (the tools guide's gate; add `--region=jp` with `extract-jp:lt`/`rebuild-jp` for JP). SHA-stable while the layout is pinned: every mapping change keeps SHA-1 `911239b4…` unless the plan records why. Never compare the original ROM with a rebuild byte- or location-wise (`AGENTS.md`); the baseline SHA-1 equal to the original is a recorded fact, not a check method. |
+| Gate | `npm run extract:lt` → **`npm test`** (byte-exact, must PASS) → `npm run rebuild` (must succeed; its SHA-1 is recorded, not required to equal the original) → `npm run merge -- --check` (once code carries address tags) → `npm run names -- --check`. JP: `extract-jp:lt`, `npm run test-jp`, `rebuild-jp`, `--region=jp` on the checks. Names and notes change neither SHA-1. The original ROM is compared with a rebuild only through `npm test` (`AGENTS.md`); the normal rebuild is compared with earlier normal rebuilds. |
 
 ---
 
@@ -89,7 +91,7 @@ gaia-core's `QuintetLZ` (`dist/`) was run over every "compressed" range of `rom_
 
 ### 1.5 Free space
 
-Bank-end filler over 256 bytes (EU): bank `$1B` 1,649 B, bank `$23` 12,704 B. (JP: `$19` and `$21`, same sizes.)
+Bank-end filler over 256 bytes (EU): bank `$1B` 1,649 B, bank `$23` 12,704 B. (JP: `$19` and `$21`, same sizes.) Plan: declare every filler run as a file of a `pinnedOnly` type (`Filler`, guide 10), so the byte-exact test keeps it in place and the normal build drops it and gains the space.
 
 ### 1.6 Repository state
 
@@ -108,6 +110,7 @@ Set up 2026-12-22 (Phase 0), committed by User on `main` (`fc1de70`, `2e57e3f` N
 | D5 | Walkthrough sources for Phase 2 | Primary: `docs/walkthrough/sources/KeyBlade999.txt` (User's choice, §1.3b). Live sources added where it is thin, each fact cited by URL: StrategyWiki, Almar's Guides, RPGClassics shrine, Data Crystal (live page), and the game's own text, which wins over all of them |
 | D6 | Tool set | **Settled 2026-12-22 by User: `@gaialabs/analysis`.** It has all `blocks` operations (`merge`, `move-part`, `split-part`, `join-parts`, `type`, `to-file`, `file-tail`, `rename`, `set`) with one verifier, so nothing needs porting |
 | D7 | Commit `.mcp.json` (GaiaMesen MCP server, machine paths; guide 03 says ask) | Created; not in `.gitignore`, so it would be committed unless you say no |
+| D8 | Packed assets in the two builds | `uncompress: true` stays (the normal build ships decompressed); add `keepPacked: true` once the first compressed files are mapped (Phase 5), so the byte-exact test rebuilds unchanged assets from their `.packed` bytes even where our packer differs. Extract with both settings, otherwise there are no `.packed` files |
 
 ---
 
@@ -161,7 +164,7 @@ Guide: 03 (Mesen MCP, CDL, warp sweep, keep the log clean), 06 (code, M/X, overr
 - [ ] 3.3 Mesen2 code/data log (GaiaMesen MCP): boot, title, intro, Crysta, first tower, a battle, menus, save. Then a **warp sweep** through every scene id found in 2.3 (write the location id, trigger a map change, ~160 frames each) to reach map loaders and actor code. Port RS1's `play-probe.mjs` and Brain Lord's `cdl-summary.mjs` / `propose-cdl-blocks.mjs` into `scripts/analysis/` (read-only; they write specs, the change itself goes through `npm run blocks`). `npm run audit` replaces hand-made coverage counts once parts are typed.
 - [ ] 3.4 Code census: bank → role table (§1); `Code` parts for every executed run with CDL M/X flags in `overrides.json`, `Binary` elsewhere; 0 garbage opcodes. Set `bankMirror` once the `.bXX` suffixes show the dominant mirror (expect `80`).
 - [ ] 3.5 First names: vectors, boot, main loop, NMI, COP dispatcher, scene loader entry.
-- Gate: standard gate (now including `merge --check`), SHA unchanged, rebuilt ROM boots in Mesen.
+- Gate: standard gate (now including `merge --check`), `npm test` PASS, normal rebuild boots in Mesen.
 
 Suggested commit: `Terranigma phase 3: boot path, COP engine and code census`.
 
@@ -172,9 +175,9 @@ Guide: 09 (string types, commands, dictionaries, raw dictionary words with `!`).
 
 - [ ] 4.1 Dialogue renderer from the code (Phase 3): command bytes (`$C0`–`$FF` range per Data Crystal), dictionaries `$D2`/`$E5`/`$E6` at `0x12C5CD`–`0x12DE0F`, item names (`0x1285A4`) and descriptions, shop texts, region names.
 - [ ] 4.2 `eu/stringTypes.json`: character map from `text_table.txt` (EU English), verified against the font at `0x368000` and against rendered text in Mesen; commands with operand sizes from the renderer; dictionaries as gaia-core `dictionaries` (guide 09).
-- [ ] 4.3 Type every text table and string pool; text that rebuilds SHA-stable.
+- [ ] 4.3 Type every text table and string pool; `npm test` stays byte-exact (`dictionaryOrder`, `dictionaryWordStart` if strings come back with another size).
 - [ ] 4.4 JP string type (hiragana/katakana modes, kanji prefixes) drafted from `text_table.txt` but applied only in Phase 11.
-- Gate: SHA unchanged; dialogue of the first scenes reads correctly in `extracted/`.
+- Gate: `npm test` PASS; dialogue of the first scenes reads correctly in `extracted/`.
 
 Suggested commit: `Terranigma phase 4: text encoding, dictionaries and string tables`.
 
@@ -187,7 +190,8 @@ Guide: 10, 11 (check **every** class of data, write the result per class in `doc
 - [ ] 5.2 Compare with gaia-core `QuintetLZ` (§1.4): header variants (`00 00` word, sizes with bit 15), dictionary init and offset. If it differs, a `QuintetLZ` option or a new provider in gaia-core: **a core change, asked for first** (guide 13), opt-in, unit tests, regression over all baseroms.
 - [ ] 5.3 Decoder in `scripts/analysis/` that computes the true consumed length of every stream; fix `end` values; round trip compress(expand(x)) = x on every stream or a recorded exception.
 - [ ] 5.4 First `eu/files.json` under `system` with neutral names: sprite graphics, map graphics, map arrangements, palettes, font, music/samples (N-SPC, shared with IoG: `gaia-iog-baserom/docs/audio/spc-engine.md`); `fileTypes.json` gets the real types.
-- Gate: every compressed file extracts without warnings, SHA unchanged (pinned layout), tile viewer spot check.
+- [ ] 5.5 `keepPacked: true` (D8) and filler as `pinnedOnly` files (§1.5); the normal rebuild then ships the assets decompressed and without filler, so check that it still boots and record its size and SHA-1.
+- Gate: every compressed file extracts without warnings, `npm test` PASS (from the `.packed` files), normal rebuild boots, tile viewer spot check.
 
 Suggested commit: `Terranigma phase 5: compression and first files.json`.
 
@@ -200,7 +204,7 @@ Suggested commit: `Terranigma phase 5: compression and first files.json`.
 | 6 | Scene loader and its tables | Map metadata (`meta<>`-style commands as in IoG, if the loader confirms it), spawn lists, warps typed; files and blocks assigned to scenes |
 | 7 | Remaining data and scripts | Stats tables (`0xDB92A`…), shops, actor scripts; no `Binary` left without a reason |
 | 8 | Bank numbers and split pointers | `labels.json`, `rewrites.json` |
-| 9 | Regroup into modules, movable blocks | Final block structure |
+| 9 | Regroup into modules, movable blocks | Final block structure for the normal build (logical grouping, movable, no filler, decompressed assets); `npm test` keeps passing because the test pins every run at its original place |
 | 10 | Names, notes, docs | `docs/code/`, RAM names in `mnemonics.json` |
 | 11 | JP region | Crosswalk from EU, `jp/` generated, own baseline gate, differences page |
 
@@ -214,6 +218,7 @@ Suggested commit: `Terranigma phase 5: compression and first files.json`.
 | 2026-12-22 | Branch, boot test | Branch renamed `master` → `main` (no commits yet); boot test redone with GaiaMesen after the .NET update |
 | 2026-12-22 | Walkthrough source | KeyBlade999 FAQ in `docs/walkthrough/sources/` adopted as primary (D5); live sources listed in §1.3b |
 | 2026-12-22 | Plan aligned with the guide | Guide page per phase, baseline gate items, `.mcp.json`, coverage and boot scripts |
+| 2026-12-23 | Two builds: byte-exact test | Core 1.0.14 docs: `npm test`/`npm run test-jp` added (User), `pinnedLayout` removed from both `config.json`. Plan gate now `npm test`; D8 (keepPacked), filler as `pinnedOnly`, Phases 5 and 9 adjusted. `extract:lt` + `npm test` PASS EU `911239b4…`, `extract-jp:lt` + `test-jp` PASS JP `f787672e…`; normal rebuild still `911239b4…` while everything is `Binary` |
 | 2026-12-22 | Phase 2.3b, 2.4 | Warp sweep of 903 scenes; banners found in the sprite placement data; `docs/scenes.md`, `eu/groups.json` (40 groups), crosswalk; gate passed |
 | 2026-12-22 | Phase 2.3 | Scene id `$047E` confirmed in Mesen; map metadata table format and index settled (OQ-001) |
 | 2026-12-22 | Phase 2.1, 2.2 | Walkthrough pages generated and written (§Phase 2); Data Crystal map checked against the ROM (§1.3), five open questions |

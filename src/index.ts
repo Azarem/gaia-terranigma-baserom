@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'path';
 import { existsSync, readdirSync, readFileSync } from 'fs';
 import { createHash } from 'crypto';
 import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, saveFileAsText } from '@gaialabs/core';
-import { DbRootUtils, assertExtractComplete, extractWithSweep } from '@gaialabs/core';
+import { DbRootUtils, assertExtractComplete, extractWithSweep, testByteExact } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
 
@@ -171,6 +171,17 @@ export async function rebuildJp(inPath: string, outPath: string, baseRomPath: st
     console.log(`Size: ${outData.romData.length} bytes, checksum: ${outData.header.checksum}`);
 }
 
+/** Byte-exact test, for automated tests only: rebuilds the extract alone, pinned, and compares it with the original ROM */
+export async function testPinned(region: 'eu' | 'jp' = 'eu', romPath?: string): Promise<boolean> {
+    const result = region === 'jp'
+        ? await testByteExact(jp, {
+            romPath: romPath ?? process.env.ROM_PATH_JP ?? './rebuilt/Tenchi Souzou (Japan).sfc', romVariable: 'ROM_PATH_JP',
+            outPath: './rebuilt-jp/pinned-test.smc', extractedPath: './extracted-jp', extractCommand: 'npm run extract-jp',
+        })
+        : await testByteExact(db, { romPath: romPath ?? process.env.ROM_PATH ?? './rebuilt/Terranigma (Europe).sfc', extractedPath: './extracted' });
+    return result.passed;
+}
+
 // CLI handler - only execute when run directly (not when imported as a module)
 const isMainModule = resolve(process.argv[1] || '') === fileURLToPath(import.meta.url);
 
@@ -205,6 +216,14 @@ if (isMainModule) {
                     await extractJP(args[0], args[1], flags);
                     console.log('ROM extraction completed successfully!');
                     break;
+                case 'test':
+                    console.log('Starting byte-exact test...');
+                    if (!await testPinned('eu', args[0])) process.exit(1);
+                    break;
+                case 'test-jp':
+                    console.log('Starting JP byte-exact test...');
+                    if (!await testPinned('jp', args[0])) process.exit(1);
+                    break;
                 case 'rebuild':
                     console.log('Starting ROM rebuild...');
                     await rebuild(args[0], args[1], args[2]);
@@ -217,7 +236,7 @@ if (isMainModule) {
                     break;
                 default:
                     console.error('Unknown command:', command);
-                    console.log('Available commands: extract, extract-jp, rebuild, rebuild-jp');
+                    console.log('Available commands: extract, extract-jp, rebuild, rebuild-jp, test, test-jp');
                     process.exit(1);
             }
         } catch (error) {

@@ -50,6 +50,7 @@ The files in each folder are described in the gaia-core mapping guide (`gaia-cor
 | `npm run extract-jp` / `extract-jp:lt` | Extract the JP ROM into `./extracted-jp` |
 | `npm run rebuild` | Rebuild `./rebuilt/GaiaLabs-Terranigma.smc`, print SHA-1, write `rebuilt/layout.json` |
 | `npm run rebuild-jp` | Rebuild `./rebuilt-jp/GaiaLabs-Terranigma-JP.smc` |
+| `npm test`, `npm run test-jp` | Byte-exact test: rebuild the extract alone, pinned, and compare it with the original ROM |
 | `npm run names -- <spec> [--dry-run]` / `names -- --check` | Add or rename labels in `eu/names/` |
 | `npm run merge -- <spec> [--dry-run]` / `merge -- --check` | Block notes, part notes, comments in `notes/` |
 | `npm run blocks -- <spec> [--dry-run]` | Regroup `eu/blocks.json` |
