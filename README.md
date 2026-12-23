@@ -9,7 +9,9 @@ You need your own copy of the original ROMs. This repository does not include RO
 ## Setup
 
 1. Node.js 24 or newer (the scripts run TypeScript directly).
-2. `npm install`, or, in the GaiaLabs workspace, link the local core:
+2. Clone and build [gaia-analysis](https://github.com/Azarem/gaia-analysis) next to this repository (`npm install`, `npm run build`): `package.json` links it as `file:../gaia-analysis` until it is on npm. Then run `npm install` here.
+
+   In the GaiaLabs workspace, replace the installed core with a link to the local one:
 
    ```powershell
    New-Item -ItemType Junction -Path node_modules\@gaialabs\core -Target ..\gaia-core
@@ -53,8 +55,11 @@ The files in each folder are described in the gaia-core mapping guide (`gaia-cor
 | `npm run blocks -- <spec> [--dry-run]` | Regroup `eu/blocks.json` |
 | `npm run audit` | Read-only coverage and reference report |
 
+`names`, `merge`, `blocks` and `audit` are the `gaia-analysis` command of `@gaialabs/analysis`, set up in `gaia.config.ts`. Add `--region=jp` for Tenchi Souzou. `npx gaia-analysis help <command>` prints the options and the spec format; the guide for AI agents is `node_modules/@gaialabs/analysis/AGENTS.md`.
+
 ## Related projects
 
 - [gaia-core](https://github.com/Azarem/gaia-core): ROM processing engine (`@gaialabs/core`).
 - `gaia-iog-baserom`, `gaia-blazer-baserom`: the other Quintet games, closest in engine.
-- `gaia-brainlord-baserom`: source of this repository's tools (HiROM, two regions).
+- [gaia-analysis](https://github.com/Azarem/gaia-analysis): mapping and audit tools (`@gaialabs/analysis`).
+- `gaia-brainlord-baserom`: another HiROM project with two regions.
