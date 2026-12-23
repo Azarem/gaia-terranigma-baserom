@@ -1,0 +1,74 @@
+[
+ {
+  "address": 32791,
+  "old": "binary_008017",
+  "new": "Reset",
+  "row": "Reset handler (JML from $80:8000): CLD, D=0, S=$01FF, B=$81, init calls, first scene change"
+ },
+ {
+  "address": 32835,
+  "old": "loc_008043",
+  "new": "MainLoop",
+  "row": "Frame loop, ends JMP ($049E) into the mode handler"
+ },
+ {
+  "address": 33656,
+  "old": "code_008378",
+  "new": "CopDispatch",
+  "row": "COP vector handler: reads the command id after COP and jumps through CopHandlerTable"
+ },
+ {
+  "address": 33714,
+  "old": "code_list_0083B2",
+  "new": "CopHandlerTable",
+  "row": "240 COP command handlers, ids $00-$EF"
+ },
+ {
+  "address": 33680,
+  "old": "code_008390",
+  "new": "CopReturn2",
+  "row": "COP exit past 2 operand bytes"
+ },
+ {
+  "address": 33687,
+  "old": "code_008397",
+  "new": "CopReturn4",
+  "row": "COP exit past 4 operand bytes"
+ },
+ {
+  "address": 33696,
+  "old": "code_0083A0",
+  "new": "CopReturn5",
+  "row": "COP exit past 5 operand bytes"
+ },
+ {
+  "address": 33705,
+  "old": "binary_0083A9",
+  "new": "CopReturn8",
+  "row": "COP exit past 8 operand bytes"
+ },
+ {
+  "address": 391719,
+  "old": "code_05FA27",
+  "new": "NmiHandler",
+  "row": "NMI handler (vector JML $85:FA27)"
+ },
+ {
+  "address": 392088,
+  "old": "binary_05FB98",
+  "new": "IrqHandler",
+  "row": "IRQ vector target: RTI"
+ },
+ {
+  "address": 392089,
+  "old": "code_05FB99",
+  "new": "BrkHandler",
+  "row": "BRK vector target"
+ },
+ {
+  "address": 886520,
+  "old": "code_0D86F8",
+  "new": "SceneChange",
+  "row": "Scene changer, called from Reset with $047C=1 (Phase 2 warp sweep)"
+ }
+]

@@ -1,0 +1,435 @@
+{
+    "_about": "Input of scripts/import/copdef.mjs: COP commands whose operands were read by hand from the handler (bank $80) because the static scan found several exits, a jump table, a condition or noise in the code/data log. 'why' gives the evidence. Open ones are in plans/extracted-audit/questions/OQ-006 and OQ-007.",
+    "commands": {
+        "22": {
+            "def": {
+                "parts": [],
+                "halt": true
+            },
+            "why": "VARIABLE: $80:8CD8 Byte low, Byte high, then a table of (high - low + 1) code words chosen by $0026,X (OQ-006)"
+        },
+        "39": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:921F: goes on after 2 bytes while moving; on arrival skips the next 6 (or 10 with bit 7 of byte 0) bytes of script"
+        },
+        "46": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte",
+                    "Word",
+                    "Word",
+                    "Byte"
+                ]
+            },
+            "why": "$80:9532 reads bytes 0, 1, skips 4, reads byte 6, goes on at +7; log: 7 (4 sites)"
+        },
+        "47": {
+            "def": {
+                "parts": [],
+                "halt": true
+            },
+            "why": "VARIABLE: $80:963A condition list as Cop09 (OQ-006)"
+        },
+        "51": {
+            "def": {
+                "parts": [
+                    "Byte"
+                ]
+            },
+            "why": "$80:9917 one byte, returns at +1; the BRK the scan met lies after the handler's own return"
+        },
+        "52": {
+            "def": {
+                "parts": [
+                    "Byte"
+                ]
+            },
+            "why": "$80:9954 one byte, ends in JMP $CB8F which returns at +1"
+        },
+        "53": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:9991 reads byte 0 once per count, then byte 1; returns at +2"
+        },
+        "61": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:9C03 reads byte 0, leaves by JMP $83A0 (+5): 6; log: 6"
+        },
+        "66": {
+            "def": {
+                "parts": [],
+                "halt": true
+            },
+            "why": "$80:9D5A continues at the long address saved in $7F1018-A"
+        },
+        "91": {
+            "def": {
+                "parts": []
+            },
+            "why": "$80:A395 no operands"
+        },
+        "99": {
+            "def": {
+                "parts": [
+                    "@Code",
+                    "Word"
+                ]
+            },
+            "why": "$80:A4B6 new actor: code address ($000A), bank ($000C), Word ($0004); +5 also when no slot is free"
+        },
+        "00": {
+            "def": {
+                "parts": [
+                    "@Code"
+                ]
+            },
+            "why": "$80:8592 call: saves the address after the operands in $7F0004-6 and goes to the long code address; Cop01 returns there, so the script goes on after it"
+        },
+        "01": {
+            "def": {
+                "parts": [],
+                "halt": true
+            },
+            "why": "$80:85B8 returns to the long address saved by Cop00 in $7F0004-6 (call/return pair); falls through only when none is saved"
+        },
+        "04": {
+            "def": {
+                "parts": []
+            },
+            "why": "$80:8613 loop end: counter $7F0002 and loop start $7F0000 set by Cop02; goes on after the loop"
+        },
+        "09": {
+            "def": {
+                "parts": [],
+                "halt": true
+            },
+            "why": "VARIABLE: $80:8695 reads a list of condition words until one with the top bits clear (OQ-006)"
+        },
+        "3A": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:929C: same layout as Cop39"
+        },
+        "4B": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Word"
+                ]
+            },
+            "why": "$80:975B Byte (index, bits 6-7 = set/add/subtract) and Word (BCD value at $0640,X); the subtract path returns at +1, the others at +3; log: 3"
+        },
+        "4D": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Word"
+                ]
+            },
+            "why": "$80:9801 same layout as Cop4B"
+        },
+        "5A": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Word",
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:9AEB reads 0, 1-2, 3, 4 and calls the WRAM block move at $0402; log: 5"
+        },
+        "5F": {
+            "def": {
+                "parts": [
+                    "&Code",
+                    "&Code",
+                    "&Code",
+                    "&Code"
+                ]
+            },
+            "why": "$80:9BEA switch on $0956 (0-3) over four code words, else goes on at +8"
+        },
+        "6A": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:9DD6 returns at +2; the BRK the scan met lies after the handler"
+        },
+        "8E": {
+            "def": {
+                "parts": []
+            },
+            "why": "$80:A32F waits (yield) until $80:ED75 returns carry clear, then goes on at +0; other lengths in the log are code that happens to follow"
+        },
+        "A0": {
+            "def": {
+                "parts": [
+                    "@Code",
+                    "Word"
+                ]
+            },
+            "why": "$80:A693 as Cop99"
+        },
+        "A9": {
+            "def": {
+                "parts": [
+                    "@Code"
+                ]
+            },
+            "why": "$80:A897 new actor from a long code address; +3"
+        },
+        "B0": {
+            "def": {
+                "parts": [
+                    "Byte"
+                ],
+                "conditions": [
+                    {
+                        "offset": 0,
+                        "value": 255,
+                        "parts": [
+                            "Byte",
+                            "Address"
+                        ]
+                    }
+                ]
+            },
+            "why": "$80:A975 byte 0 = $FF: a long data address follows (4 bytes), else 1 byte"
+        },
+        "BE": {
+            "def": {
+                "parts": [
+                    "@Code",
+                    "Word"
+                ],
+                "halt": true
+            },
+            "why": "$80:AAC1 sets the actor's code address, bank and $000E, then yields: the script does not go on"
+        },
+        "C1": {
+            "def": {
+                "parts": [
+                    "Word"
+                ]
+            },
+            "why": "$80:AB17 timer Word to $000E, resumes at +2 after the wait; log: 2"
+        },
+        "C2": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AB2E goes to the word when $80:C092/$80:C164 return carry set, else +2 (OQ-007: $80:C164 reads [$36],Y further)"
+        },
+        "C3": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AB4C as CopC2"
+        },
+        "C4": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AB6A as CopC2"
+        },
+        "C5": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AB88 as CopC2"
+        },
+        "C7": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:ABBF goto word or +2 when bit 7 of $0868 is clear; with it set +8 (OQ-007)"
+        },
+        "C8": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AC3F as CopC7"
+        },
+        "C9": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:ACB9 as CopC7"
+        },
+        "CA": {
+            "def": {
+                "parts": [
+                    "&Code"
+                ]
+            },
+            "why": "$80:AD39 as CopC7"
+        },
+        "CC": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:AE38 five bytes (the loop is over the screen, not over operands); log: 5"
+        },
+        "CD": {
+            "def": {
+                "parts": []
+            },
+            "why": "$80:AF22 no operands; waits"
+        },
+        "CE": {
+            "def": {
+                "parts": [
+                    "Word",
+                    "Word",
+                    "Word",
+                    "Byte",
+                    "Word"
+                ]
+            },
+            "why": "$80:B074 9 bytes; a first word of 0 takes 6 bytes (OQ-007: a word condition is not expressible); log: 9"
+        },
+        "D1": {
+            "def": {
+                "parts": []
+            },
+            "why": "$80:B1D1 no operands"
+        },
+        "D3": {
+            "def": {
+                "parts": [
+                    "Word",
+                    "&Code",
+                    "&Code",
+                    "&Code"
+                ],
+                "halt": true
+            },
+            "why": "$80:B362 compares the distance to Ark with the Word, goes to one of three code words; log: 8"
+        },
+        "D4": {
+            "def": {
+                "parts": [
+                    "Word",
+                    "&Code",
+                    "&Code",
+                    "&Code"
+                ],
+                "halt": true
+            },
+            "why": "$80:B38A as CopD3; log: 8"
+        },
+        "D7": {
+            "def": {
+                "parts": [
+                    "&Code",
+                    "&Code"
+                ],
+                "halt": true
+            },
+            "why": "$80:B4B1 goes to one of two code words (horizontal or vertical distance to Ark larger)"
+        },
+        "DD": {
+            "def": {
+                "parts": [
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte",
+                    "Byte"
+                ],
+                "conditions": [
+                    {
+                        "offset": 0,
+                        "value": 0,
+                        "parts": [
+                            "Byte",
+                            "Byte",
+                            "Byte",
+                            "Byte",
+                            "Byte"
+                        ]
+                    }
+                ]
+            },
+            "why": "$80:B735 byte 0 = 0: 5 bytes, else 7"
+        },
+        "DE": {
+            "def": {
+                "parts": [
+                    "Byte"
+                ]
+            },
+            "why": "$80:B7D6 one byte, resumes at +1 after the wait"
+        },
+        "EC": {
+            "def": {
+                "parts": [
+                    "Word",
+                    "Byte",
+                    "Word",
+                    "Byte",
+                    "Byte",
+                    "Byte"
+                ]
+            },
+            "why": "$80:B9FB two long data addresses ([$66], [$6A]) and two bytes; log: 8. Written as Word+Byte: as Address the rebuild writes the bank of $CF:18BE as $0F (OQ-007)"
+        },
+        "EE": {
+            "def": {
+                "parts": [
+                    "Byte"
+                ]
+            },
+            "why": "$80:9F93 one byte"
+        }
+    }
+}

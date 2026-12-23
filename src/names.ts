@@ -14,9 +14,13 @@
  * import and array entry below.
  */
 import bank00 from '../eu/names/bank00.json' with { type: 'json' };
+import bank05 from '../eu/names/bank05.json' with { type: 'json' };
+import bank0D from '../eu/names/bank0D.json' with { type: 'json' };
 
 const bankNames: Record<string, string>[] = [
     bank00,
+    bank05,
+    bank0D,
 ];
 
 export const names: Record<string, string> = Object.assign({}, ...bankNames);
