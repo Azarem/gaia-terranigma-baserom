@@ -55,7 +55,7 @@ The files in each folder are described in the gaia-core mapping guide (`gaia-cor
 | `npm run blocks -- <spec> [--dry-run]` | Regroup `eu/blocks.json` |
 | `npm run audit` | Read-only coverage and reference report |
 
-`names`, `merge`, `blocks` and `audit` are the `gaia-analysis` command of `@gaialabs/analysis`, set up in `gaia.config.ts`. Add `--region=jp` for Tenchi Souzou. `npx gaia-analysis help <command>` prints the options and the spec format; the guide for AI agents is `node_modules/@gaialabs/analysis/AGENTS.md`.
+`names`, `merge`, `blocks` and `audit` are the `gaia-analysis` command of `@gaialabs/analysis`, set up in `gaia.config.ts`. Add `--region=jp` for Tenchi Souzou. `npx gaia-analysis help <command>` prints the options and the spec format; the guide for AI agents is `node_modules/@gaialabs/analysis/AGENTS.md`. This project's own rules for agents are in `AGENTS.md`.
 
 ## Related projects
 

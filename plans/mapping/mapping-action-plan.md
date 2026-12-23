@@ -1,6 +1,6 @@
 # Terranigma (EU) — mapping plan
 
-Status (2026-12-22): **draft, waiting for User's review.** Phase 0 (setup) and Phase 1 (all-`Binary` baseline) are done. The "first round" proposed for approval is Phases 2–5 (§4). Follows the gaia-core ROM mapping guide (`gaia-core/docs/rom-mapping/`, "the guide"): its rules (README), setup (01), work order and gates (04) and pitfalls (15). Phase numbers are the guide's (04 §Order of work). Written from the ROMs, `docs/datacrystal/` (Data Crystal ROM map, RAM map, text tables), the gaia-core guide (`gaia-core/docs/rom-mapping/`) and the sibling baseroms (`gaia-brainlord-baserom` for tools and plan format, `gaia-iog-baserom` and `gaia-blazer-baserom` as the closest engines, `gaia-rs1-baserom` for the newest tooling).
+Status (2026-12-22): Phase 0 (setup) and Phase 1 (all-`Binary` baseline) are done and committed. **Phase 2 in progress.** The first round is Phases 2–5 (§4). Follows the gaia-core ROM mapping guide (`gaia-core/docs/rom-mapping/`, "the guide"): its rules (README), setup (01), work order and gates (04) and pitfalls (15). The mapping tools and their rules are `@gaialabs/analysis` (`node_modules/@gaialabs/analysis/AGENTS.md`, "the tools guide"); where the guide describes the old per-project tools in `src/`, the tools guide wins. Phase numbers are the guide's (04 §Order of work). Written from the ROMs, `docs/datacrystal/` (Data Crystal ROM map, RAM map, text tables), the gaia-core guide (`gaia-core/docs/rom-mapping/`) and the sibling baseroms (`gaia-brainlord-baserom` for tools and plan format, `gaia-iog-baserom` and `gaia-blazer-baserom` as the closest engines, `gaia-rs1-baserom` for the newest tooling).
 
 Goal: every byte of the EU ROM is covered by a `files.json` asset, a typed `blocks.json` part, or the header; every compressed asset extracts decompressed and rebuilds; every scene's asset and actor lists are typed and named; code is split into named, documented modules; WRAM is named. The JP ROM is ported from the EU mapping at the end.
 
@@ -14,11 +14,11 @@ Each phase ends with a gate and a suggested commit message. Progress goes in §6
 |---|---|
 | ROM layout | HiROM FastROM (map mode `$31`), **4 MiB = 64 banks** (`$C0`–`$FF`). Every JSON key and every `start`/`end` is a decimal file offset. File offset = SNES address − `$C00000` for `$C0`–`$FF`; the `$80`–`$BF` / `$00`–`$3F` mirrors map only `$8000`–`$FFFF`, offset = `(bank & $3F) × $10000 + addr`. The game runs code through the `$80`–`$85` mirrors (FastROM). Label suffixes are file offsets in hex. |
 | Banks | `floor(offset / 65536)` = HiROM bank (`eu/names/bankNN.json`, `notes/*/bankNN.json`, NN = `00`–`3F`). |
-| Layout | `eu/` (primary), `jp/` (second region, Phase 11). Names in `eu/names/bankNN.json` merged by `src/names.ts`; notes in `notes/{blockNotes,partNotes,comments}/bankNN.json`. |
-| Tools | Notes/names/blocks change only through `npm run merge`, `npm run names`, `npm run blocks` (`.cursor/rules/no-adhoc-scripts.mdc`). Analysis scripts are Node only, in `scripts/analysis/`, read-only. Generators that write specs or seed files live in `scripts/import/`. |
+| Layout | `eu/` (primary), `jp/` (second region, Phase 11). Names in `eu/names/bankNN.json` merged by `src/names.ts`; notes in `notes/{blockNotes,partNotes,comments}/bankNN.json`. Tool settings (regions, ROM paths, database loaders) in `gaia.config.ts`. |
+| Tools | `src/index.ts` only extracts and rebuilds (`@gaialabs/core`). Names, notes and blocks change only through `npm run names`, `npm run merge`, `npm run blocks`, and coverage/references come from `npm run audit`: the `gaia-analysis` command of `@gaialabs/analysis` (linked as `file:../gaia-analysis`). Every spec runs with `--dry-run` first; `--region=jp` for Tenchi Souzou; `npx gaia-analysis help <command>` for spec formats. No hand edits or scripts for what these commands do (tools guide, rules 1–2). Game-specific analysis scripts are Node only, in `scripts/analysis/`, read-only; generators that write specs or seed files live in `scripts/import/` (copies kept in `gaia-analysis/games/terranigma/scripts/`, not part of the package). Project rules: `AGENTS.md`. |
 | Facts | Never invent names (places, people, items). Source: the ROM's own text, the manual, a cited guide; otherwise neutral ids plus an `OQ-` row. |
 | Git | The agent never commits or pushes. Each phase ends with a suggested commit message; User commits. No GitHub repository until User asks. |
-| Gate | `npm run extract:lt` → `npm run rebuild` → `npm run names -- --check` → `npm run merge -- --check` (once code carries address tags). SHA-stable while the layout is pinned: every mapping change keeps SHA-1 `911239b4…` unless the plan records why. Never compare the original ROM with a rebuild byte- or location-wise (`.cursor/rules/no-rom-comparison.mdc`); the baseline SHA-1 equal to the original is a recorded fact, not a check method. |
+| Gate | `npm run extract:lt` → `npm run rebuild` (compare SHA-1) → `npm run merge -- --check` (once code carries address tags) → `npm run names -- --check` (the tools guide's gate; add `--region=jp` with `extract-jp:lt`/`rebuild-jp` for JP). SHA-stable while the layout is pinned: every mapping change keeps SHA-1 `911239b4…` unless the plan records why. Never compare the original ROM with a rebuild byte- or location-wise (`AGENTS.md`); the baseline SHA-1 equal to the original is a recorded fact, not a check method. |
 
 ---
 
@@ -62,6 +62,22 @@ The vectors point at a stub table at `$C0:8000`, exactly as in Illusion of Gaia:
 
 All of it is a source to verify, not truth.
 
+**Checked against the EU ROM (step 2.2, 2026-12-22, scratch probe):** 1,537 ranges, 3,086,963 bytes listed; 123 gaps hold 1,107,386 unlisted bytes (largest: 0x1B13CC–0x1BFFFF, 0x190000–0x19D04C, and whole 32 KB halves such as 0x8000–0xFFAF, 0x58000–0x5FFFF, 0x78000–0x7FFFF, which are probably code); no range runs past the ROM.
+
+| Check | Result |
+|---|---|
+| Overlaps | One: map graphics 0x2B9000–0x2B9EC9 vs music 0x2B9E9D (OQ-005) |
+| Cross-bank ranges | Two, both "Unused" (0x3DFFF3–0x3E7FFF, 0x3EFFFF–0x3F7FFF) |
+| "Unused" | 68 ranges; 29 are one repeated byte, 39 hold varying bytes (mostly short bank tails), so "Unused" is not proof of free space |
+| Item name pointers (2 tables), item description pointers, six store text pointer tables, E5/E6 dictionary pointers | Every entry points into its data range, in order |
+| D2 dictionary pointers | 23 of 25 entries; entries 0 and 13 are `$0610`/`$061C` (OQ-002) |
+| Enemy data pointers | 97 of 99; entry 0 `$064E`, entry 74 `$0000` (OQ-003) |
+| Sprite placement pointers (0x28000, 0x38000; 1,110 words each) | `0` = none; every non-zero word points into the sprite placement data of its bank |
+| Map metadata pointers (0x6959C) | 1,104 three-byte long pointers: 201 empty (`$00:0002`), 903 distinct, all inside the five "Map metadata" ranges (0x100000, 0x1A8000, 0x1B0000, 0x2E0000, 0x358000). Read by the routine at `$86:900E` with index `$047E + $0480` (OQ-001; indexing settles in step 2.3) |
+| World map region data (0x12BC4B) | 14-byte entries as Data Crystal says, not a word table; not yet decoded |
+| Sound samples | All 54 single samples start with a length word = range size − 2 |
+| Level-up stats (0xDB92A, 561 bytes) | 51 records of 11 bytes: 24-bit EXP, then HP, STR, DEF, Luck words; stats of levels 1–5 equal the FAQ's `TERRA_15`, EXP does not (OQ-004) |
+
 ### 1.3b Walkthrough sources (`docs/walkthrough/sources/`)
 
 - **KeyBlade999, "Terranigma: An FAQ/Walkthrough"** (GameFAQs, final version 2013-02-26, 10,825 lines, English EU names). Sections are tagged `**TERRA_n**`: walkthrough in 4 chapters (`TERRA_41` The Outset … `TERRA_44` Resurrection of the Hero, with sub-tags per area such as `TERRA_41_PN` Polynese, `TERRA_43_LIO` Liotto), stat items (`TERRA_5`), Magirocks (`TERRA_6`), town expansion (`TERRA_7`), bestiary (`TERRA_8`), bosses (`TERRA_9x`), items, weapons, armor, magic, shops (`TERRA_10`–`TERRA_14`), level-up stats (`TERRA_15`). It also notes JP-only differences (an extra item count at line 397). The sections line up with Data Crystal's tables (stats, weapons, armor, rings, enemies, shops), so they double as checks for Phase 7 typing.
@@ -77,7 +93,7 @@ Bank-end filler over 256 bytes (EU): bank `$1B` 1,649 B, bank `$23` 12,704 B. (J
 
 ### 1.6 Repository state
 
-Set up 2026-12-22 (Phase 0). Tools from Brain Lord (`src/`, `us/` → `eu/`), `.cursor/rules` adapted, `node_modules/@gaialabs/core` is a junction to `C:\Work\gaia-core` (built `dist/`, last commit `07ea6ce`). Database files start as `{}`; `fileTypes.json` has only `Assembly`, `Patch`, `Unknown`. `git init` done, default branch `main`, nothing committed.
+Set up 2026-12-22 (Phase 0), committed by User on `main` (`fc1de70`, `2e57e3f` Node 24). The mapping tools first came from Brain Lord (`src/merge.ts`, `names-merge.ts`, `audit.ts`, `blocks-edit.ts` …); on 2026-12-22 they moved to `@gaialabs/analysis` and `src/` keeps only `index.ts`, `names.ts`, `names-jp.ts`, `version.ts`. `node_modules/@gaialabs/core` links `C:\Work\gaia-core` (core 1.0.12, which now owns extract-state), `node_modules/@gaialabs/analysis` links `C:\Work\gaia-analysis`. The `.cursor/rules` copies are gone; their rules are in `AGENTS.md`. Database files start as `{}`; `fileTypes.json` has only `Assembly`, `Patch`, `Unknown`.
 
 ---
 
@@ -90,7 +106,7 @@ Set up 2026-12-22 (Phase 0). Tools from Brain Lord (`src/`, `us/` → `eu/`), `.
 | D3 | Track `plans/` and `scripts/` in git? Brain Lord and RS1 ignore both | Tracked (the guide puts the action plan there) |
 | D4 | License | None yet (RS1 precedent: decide before publishing) |
 | D5 | Walkthrough sources for Phase 2 | Primary: `docs/walkthrough/sources/KeyBlade999.txt` (User's choice, §1.3b). Live sources added where it is thin, each fact cited by URL: StrategyWiki, Almar's Guides, RPGClassics shrine, Data Crystal (live page), and the game's own text, which wins over all of them |
-| D6 | Tool set: Brain Lord (strict verifier) or RS1 (`blocks` ops `type`, `to-file`, `join-parts`, `file-tail`, more tolerant verifier) | Brain Lord now; port single RS1 operations when a phase needs them, with the verifier rules of guide 13 |
+| D6 | Tool set | **Settled 2026-12-22 by User: `@gaialabs/analysis`.** It has all `blocks` operations (`merge`, `move-part`, `split-part`, `join-parts`, `type`, `to-file`, `file-tail`, `rename`, `set`) with one verifier, so nothing needs porting |
 | D7 | Commit `.mcp.json` (GaiaMesen MCP server, machine paths; guide 03 says ask) | Created; not in `.gitignore`, so it would be committed unless you say no |
 
 ---
@@ -98,7 +114,7 @@ Set up 2026-12-22 (Phase 0). Tools from Brain Lord (`src/`, `us/` → `eu/`), `.
 ## Phase 0 — Setup ✅ (2026-12-22)
 
 - [x] 0.1 Folder layout per guide 01 (`eu/`, `jp/`, `notes/`, `baserom/`, `baserom-jp/`, `src/`, `scripts/{analysis,import}/`, `docs/{code,walkthrough}/`, `plans/`).
-- [x] 0.2 `src/` from Brain Lord (`index.ts` with EU/JP modules, `names.ts`, `names-jp.ts`, merge/names/blocks/audit tools), paths `us/` → `eu/`, ROM names changed; no Brain Lord name left in `src/`.
+- [x] 0.2 `src/` from Brain Lord (`index.ts` with EU/JP modules, `names.ts`, `names-jp.ts`, merge/names/blocks/audit tools), paths `us/` → `eu/`, ROM names changed; no Brain Lord name left in `src/`. Superseded 2026-12-22: the four tools are now `@gaialabs/analysis` (`gaia.config.ts`), see §1.6.
 - [x] 0.3 `package.json` `@gaialabs/terranigma-baserom` 0.1.0 with the EU and JP script set; `.gitignore` covers `.env.local`, `extracted*/`, `rebuilt*/`, `artifacts/`, ROM and save files.
 - [x] 0.4 `config.json` (EU and JP) from `scripts/analysis/read-header.mjs`; vector labels name the stub parts (§1.2), unused vectors as integers.
 - [x] 0.5 `git init`. README.
@@ -126,10 +142,10 @@ Order follows guide 04: research before naming, code census before typing data, 
 Guide: 05. Facts with citations, no names before research.
 
 
-- [ ] 2.1 Sources (D5, §1.3b). Read KeyBlade999 section by section and write facts with citations (section tag or URL) to `docs/walkthrough/*.md`, one page per chapter (`01-the-outset.md` … `04-resurrection-of-the-hero.md`) plus `places.md`, `items.md`, `enemies-and-bosses.md`. Fill gaps from the live sources: places in story order (Underworld, the five continents of the surface world, towns, dungeons), people by place, items/equipment/magic, enemies and bosses, story events, music by place. EU and JP names side by side once the text is readable (Phase 4).
-- [ ] 2.2 Verify `docs/datacrystal/rom_map.txt` entries against the EU ROM in a scratch script: which ranges exist, which are pointer tables, which overlap. Output a table in this plan (§1.3) and `OQ-` rows for contradictions.
-- [ ] 2.3 Scene id: confirm the "current location" word (`$7E047E` per the RAM map) with Mesen, and find the map metadata table it indexes (`0x6959C` "map metadata pointers"). This gives the scene count and the backbone of `groups.json`.
-- [ ] 2.3b Warp sweep screenshots (Phase 3.3 can run early for this): one picture per scene id, matched to the walkthrough places. This is the evidence for scene names.
+- [x] 2.1 Sources (D5, §1.3b). Done 2026-12-22 for KeyBlade999: `scripts/import/walkthrough-tables.mjs` writes `docs/walkthrough/places.md` (77 area visits in story order per chapter, with floors, treasure and shop counts; replaces the planned per-chapter pages), `items.md` (11 items, 25 weapons, 25 armors, 15 rings and pins) and `enemies-and-bosses.md` (72 enemies, 10 bosses), facts only with source line numbers; `docs/walkthrough/world.md` (by hand) has the world structure, travel methods, places with several story states, counts to check (96 Magirock, 97 in JP) and the boss order. Still open from the original step: Fill gaps from the live sources: places in story order (Underworld, the five continents of the surface world, towns, dungeons), people by place, items/equipment/magic, enemies and bosses, story events, music by place. EU and JP names side by side once the text is readable (Phase 4).
+- [x] 2.2 Verify `docs/datacrystal/rom_map.txt` entries against the EU ROM in a scratch script: which ranges exist, which are pointer tables, which overlap. Output a table in this plan (§1.3) and `OQ-` rows for contradictions. Done 2026-12-22: table in §1.3, OQ-001 to OQ-005.
+- [x] 2.3 Scene id: confirm the "current location" word (`$7E047E` per the RAM map) with Mesen, and find the map metadata table it indexes (`0x6959C` "map metadata pointers"). This gives the scene count and the backbone of `groups.json`. Done 2026-12-22 (OQ-001): `$7E047E` is the scene id; entry n of the 3-byte pointer table at 0x6959C is scene n (index id × 3); ids `$000`–`$44F`, 903 with metadata. `scripts/analysis/scene-watch.mjs` logs scene changes from power-on into a new game with screenshots (`$022` intro planet, `$00F` Ark's room). Next: the warp sweep (2.3b) writes each id with a map-change trigger (candidate `$047C`, RetroAchievements note) and saves one screenshot per id.
+- [ ] 2.3b Warp sweep screenshots (Phase 3.3 can run early for this): one picture per scene id, matched to the walkthrough places. This is the evidence for scene names. Method found 2026-12-22: the scene changer at `$8D:86F8` (`LDY $047C / BEQ …`) copies `$047C` to `$047E` (old id to `$0482`), so writing an id to `$7E047C` while Ark has control warps there. `scripts/analysis/warp-sweep.mjs` boots a new game to Crysta, saves a state inside the NMI handler, and per id loads it, writes `$047C` and screenshots 200 frames later (`artifacts/warp/scene_XXX.png`, `sweep_*.json` with reached/not reached); `scripts/analysis/contact-sheet.mjs` tiles them 48 per sheet with hex labels. Test on `$000`–`$01F`: 27 of 30 reached; `$00B`–`$01D` are Crysta interiors, `$00A`/`$01E`/`$01F` Crysta outdoors, `$002`/`$003`/`$005` look like intro or world-map scenes.
 - [ ] 2.4 First `eu/groups.json`: one group per place, scenes with ids and neutral or game-text names; `docs/walkthrough-crosswalk.md` linking walkthrough steps to scene ids.
 - Gate: standard gate, SHA unchanged; scene list complete against the metadata table.
 
@@ -142,7 +158,7 @@ Guide: 03 (Mesen MCP, CDL, warp sweep, keep the log clean), 06 (code, M/X, overr
 
 - [ ] 3.1 Boot path from `$80:8017` (WRAM clear, SPC upload, first `JSL`s into banks `$86`/`$8D`), main loop, NMI (`$85:FA27`: DMA to `$4300`…, CGRAM/OAM), IRQ (`RTI`). Name them (`npm run names`), as Brain Lord Phase 1.2–1.3.
 - [ ] 3.2 COP engine: the dispatcher `$80:8378`, the 240-entry table `$C0:83B2`, per-command operand sizes read from each handler → `eu/copdef.json`. Compare each handler with IoG's command of the same id; reuse IoG names only where the handler does the same thing. Actor slot layout, data bank `$81` convention → `docs/code/actor-system.md`.
-- [ ] 3.3 Mesen2 code/data log (GaiaMesen MCP): boot, title, intro, Crysta, first tower, a battle, menus, save. Then a **warp sweep** through every scene id found in 2.3 (write the location id, trigger a map change, ~160 frames each) to reach map loaders and actor code. Port RS1's `boot-shot.mjs` / `play-probe.mjs` and Brain Lord's `cdl-summary.mjs` / `propose-cdl-blocks.mjs`.
+- [ ] 3.3 Mesen2 code/data log (GaiaMesen MCP): boot, title, intro, Crysta, first tower, a battle, menus, save. Then a **warp sweep** through every scene id found in 2.3 (write the location id, trigger a map change, ~160 frames each) to reach map loaders and actor code. Port RS1's `play-probe.mjs` and Brain Lord's `cdl-summary.mjs` / `propose-cdl-blocks.mjs` into `scripts/analysis/` (read-only; they write specs, the change itself goes through `npm run blocks`). `npm run audit` replaces hand-made coverage counts once parts are typed.
 - [ ] 3.4 Code census: bank → role table (§1); `Code` parts for every executed run with CDL M/X flags in `overrides.json`, `Binary` elsewhere; 0 garbage opcodes. Set `bankMirror` once the `.bXX` suffixes show the dominant mirror (expect `80`).
 - [ ] 3.5 First names: vectors, boot, main loop, NMI, COP dispatcher, scene loader entry.
 - Gate: standard gate (now including `merge --check`), SHA unchanged, rebuilt ROM boots in Mesen.
@@ -198,4 +214,7 @@ Suggested commit: `Terranigma phase 5: compression and first files.json`.
 | 2026-12-22 | Branch, boot test | Branch renamed `master` → `main` (no commits yet); boot test redone with GaiaMesen after the .NET update |
 | 2026-12-22 | Walkthrough source | KeyBlade999 FAQ in `docs/walkthrough/sources/` adopted as primary (D5); live sources listed in §1.3b |
 | 2026-12-22 | Plan aligned with the guide | Guide page per phase, baseline gate items, `.mcp.json`, coverage and boot scripts |
+| 2026-12-22 | Phase 2.3 | Scene id `$047E` confirmed in Mesen; map metadata table format and index settled (OQ-001) |
+| 2026-12-22 | Phase 2.1, 2.2 | Walkthrough pages generated and written (§Phase 2); Data Crystal map checked against the ROM (§1.3), five open questions |
+| 2026-12-22 | Tools → `@gaialabs/analysis` | Local `src/` tools removed (User), `gaia.config.ts` for EU and JP; plan, README and `AGENTS.md` point at the tools guide. Gate rerun: EU `extract:lt` + `rebuild` SHA-1 `911239b4…`, JP `extract-jp:lt` + `rebuild-jp` `f787672e…`; `names --check` OK (EU, JP); `merge --check` still waits for address tags; `audit` no findings; `tsc --noEmit` clean |
 | 2026-12-22 | Phase 1 baseline | EU rebuild SHA-1 `911239b4…` = original; JP `f787672e…` = original; vectors read back equal |
