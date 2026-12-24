@@ -19,7 +19,7 @@ const rom = readFileSync(process.env.ROM_PATH);
 const copdef = JSON.parse(readFileSync('eu/copdef.json', 'utf8'));
 const copSize = {};
 const SIZE = { Byte: 1, Word: 2, '&Code': 2, '@Code': 3, Address: 3 };
-for (const d of Object.values(copdef)) copSize[d.id] = (d.halt && !d.parts.length) ? null : d.parts.reduce((a, t) => a + SIZE[t], 0);
+for (const d of Object.values(copdef)) copSize[d.id] = (d.halt && !d.parts.length) || d.parts.some((t) => typeof t !== 'string') ? null : d.parts.reduce((a, t) => a + SIZE[t], 0); // a list part (OQ-006): size per site, not joined here
 const copOperands = (end) => { // operand size of a COP whose opcode and id end the run at end-2, end-1; null if none
     if (rom[end - 2] !== 0x02 || !starts.has(end - 2)) return null;
     const id = rom[end - 1], d = Object.values(copdef).find((x) => x.id === id);

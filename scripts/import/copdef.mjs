@@ -4,8 +4,8 @@
 // (multiple exits, jump tables, conditions). Names are neutral (`Cop<id>`) until the handlers are understood.
 // Operand kinds: `&Code` 2-byte code pointer in the script's bank (goto, branch, resume address), `@Code` 3-byte
 // code pointer (actor spawn, long call), `Address` 3-byte data pointer, `Byte`, `Word`. `halt`: the script never
-// goes on after the command. Commands whose operand list has no fixed length are written with `halt` and no
-// operands and listed in `variable` (OQ-006): gaia-core cannot describe them yet.
+// goes on after the command. Commands whose operand list has no fixed length ($09, $22, $47) take gaia-core list parts
+// from cop-manual.json (OQ-006); scripts/import/cop-lists-spec.mjs joins their lists to the code.
 // Usage: node --env-file=.env.local scripts/import/copdef.mjs [--dry-run]
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';

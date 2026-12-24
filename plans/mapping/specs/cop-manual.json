@@ -3,10 +3,18 @@
     "commands": {
         "22": {
             "def": {
-                "parts": [],
-                "halt": true
+                "parts": [
+                    "Byte",
+                    "Byte",
+                    {
+                        "repeat": [
+                            "&Code"
+                        ],
+                        "count": "@1-@0+1"
+                    }
+                ]
             },
-            "why": "VARIABLE: $80:8CD8 Byte low, Byte high, then a table of (high - low + 1) code words chosen by $0026,X (OQ-006)"
+            "why": "$80:8CD8 low byte L, high byte H, then a code pointer for each index L..H; jumps by $0026,X, goes on after the table when $0026,X is above H. OQ-006"
         },
         "39": {
             "def": {
@@ -31,10 +39,25 @@
         },
         "47": {
             "def": {
-                "parts": [],
-                "halt": true
+                "parts": [
+                    {
+                        "repeat": [
+                            "Word"
+                        ],
+                        "until": [
+                            {
+                                "mask": 32768,
+                                "value": 32768
+                            },
+                            {
+                                "mask": 61440,
+                                "value": 0
+                            }
+                        ]
+                    }
+                ]
             },
-            "why": "VARIABLE: $80:963A condition list as Cop09 (OQ-006)"
+            "why": "$80:963A reads the same condition words as Cop09, no pointer: goes on when the condition holds, else waits (JSL $80:BD57) and runs the command again. OQ-006"
         },
         "51": {
             "def": {
@@ -119,10 +142,26 @@
         },
         "09": {
             "def": {
-                "parts": [],
-                "halt": true
+                "parts": [
+                    {
+                        "repeat": [
+                            "Word"
+                        ],
+                        "until": [
+                            {
+                                "mask": 32768,
+                                "value": 32768
+                            },
+                            {
+                                "mask": 61440,
+                                "value": 0
+                            }
+                        ]
+                    },
+                    "&Code"
+                ]
             },
-            "why": "VARIABLE: $80:8695 reads a list of condition words until one with the top bits clear (OQ-006)"
+            "why": "$80:8695 reads condition words until one with bit 15 set or the top four bits clear (bit 15: jump when false), then a code pointer: jump there when the condition holds, else skip it ($8390). OQ-006, gaia-core list parts"
         },
         "3A": {
             "def": {

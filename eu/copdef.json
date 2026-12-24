@@ -52,8 +52,24 @@
   },
   "Cop09": {
     "id": 9,
-    "parts": [],
-    "halt": true
+    "parts": [
+      {
+        "repeat": [
+          "Word"
+        ],
+        "until": [
+          {
+            "mask": 32768,
+            "value": 32768
+          },
+          {
+            "mask": 61440,
+            "value": 0
+          }
+        ]
+      },
+      "&Code"
+    ]
   },
   "Cop0A": {
     "id": 10,
@@ -253,8 +269,16 @@
   },
   "Cop22": {
     "id": 34,
-    "parts": [],
-    "halt": true
+    "parts": [
+      "Byte",
+      "Byte",
+      {
+        "repeat": [
+          "&Code"
+        ],
+        "count": "@1-@0+1"
+      }
+    ]
   },
   "Cop23": {
     "id": 35,
@@ -502,8 +526,23 @@
   },
   "Cop47": {
     "id": 71,
-    "parts": [],
-    "halt": true
+    "parts": [
+      {
+        "repeat": [
+          "Word"
+        ],
+        "until": [
+          {
+            "mask": 32768,
+            "value": 32768
+          },
+          {
+            "mask": 61440,
+            "value": 0
+          }
+        ]
+      }
+    ]
   },
   "Cop48": {
     "id": 72,

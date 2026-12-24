@@ -1,11 +1,15 @@
 # OQ-006: COP commands with operand lists of no fixed length
 
-COP `$09`, `$22` and `$47` read a list whose length depends on its own bytes (the handlers loop over `[$36]` until a
-terminator; see `plans/mapping/specs/cop-manual.json`, field `why`). gaia-core copdef has no part type for such a
-list, so they are written as `[]` with `halt`: the extraction stops decoding after the id and the list stays in a
-Binary part (about 190 sites in the code/data log).
+COP `$09`, `$22` and `$47` read a list whose length depends on its own bytes (handlers `$80:8695`, `$80:8CD8`,
+`$80:963A`; evidence in `plans/mapping/specs/cop-manual.json`, field `why`).
 
-Options: a core part type for a terminated list (needs User's yes, core is not changed without it), or a per-site
-Binary split as now.
+Settled 2026-12-24: gaia-core copdef list parts (`repeat` with `count` or `until`, added with User's yes, core doc 06).
+- `$09`: condition words up to one with bit 15 set or the top four bits clear, then `&Code`.
+- `$47`: the same words, no pointer.
+- `$22`: low byte, high byte, then one `&Code` per index.
 
-Status: open (2026-12-23); asked User whether core may be extended.
+`scripts/import/cop-lists-spec.mjs` joined the 188 lists to their Code parts (`plans/mapping/specs/cop-lists.json`,
+`npm run blocks`); census-types typed 3,272 never-run labels that now decode as garbage `Binary`
+(`plans/mapping/cop-lists-types.md`). Byte-exact test passes.
+
+Status: closed (2026-12-24).

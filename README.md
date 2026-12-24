@@ -6,6 +6,8 @@ This package supplies the game-specific database that [gaia-core](https://github
 
 You need your own copy of the original ROMs. This repository does not include ROM images.
 
+Questions, ideas or bug reports? Join the [GaiaLabs Discord](https://discord.com/invite/TbeN7YA2F7).
+
 ## Setup
 
 1. Node.js 24 or newer (the scripts run TypeScript directly).
